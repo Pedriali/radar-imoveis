@@ -1008,8 +1008,8 @@
 -51.164626
 ],
 "local:centro|dunasdourada": [
--23.318,
--51.154
+-23.318829,
+-51.154508
 ],
 "local:centro|dunasdouradaregiaocentraldelondrina": [
 -23.318,
@@ -1410,6 +1410,10 @@
 "local:centro|maragogipe|73": [
 -23.305791,
 -51.164859
+],
+"local:centro|maranhao|117": [
+-23.310255,
+-51.157031
 ],
 "local:centro|maranhao|177": [
 -23.310732,
@@ -1972,8 +1976,8 @@
 -51.16809
 ],
 "local:centro|primeparanagua": [
--23.309,
--51.169368
+-23.30908,
+-51.169398
 ],
 "local:centro|primepiaui": [
 -23.31318,
@@ -2148,8 +2152,8 @@
 -51.16097
 ],
 "local:centro|santahelena": [
--23.310921,
--51.161493
+-23.310839,
+-51.161231
 ],
 "local:centro|santamonica": [
 -23.31237,
@@ -2251,6 +2255,10 @@
 -23.316284,
 -51.160416
 ],
+"local:centro|sao vicente|74": [
+-23.307089,
+-51.159798
+],
 "local:centro|savana": [
 -23.314432,
 -51.169811
@@ -2285,7 +2293,7 @@
 ],
 "local:centro|sergipe|506": [
 -23.309,
--51.158
+-51.157
 ],
 "local:centro|sergipe|894": [
 -23.309685,
@@ -3760,8 +3768,8 @@
 -51.201019
 ],
 "local:royalgolfresidence": [
--23.347437,
--51.196619
+-23.347631,
+-51.199151
 ],
 "local:royalmaison": [
 -23.349094,
@@ -4592,6 +4600,7 @@
 "predio:paseo santos - plaenge": null,
 "predio:passei santos": null,
 "predio:passeo": null,
+"predio:piscina": null,
 "predio:piscinas": null,
 "predio:pitangua": null,
 "predio:polaris": null,
