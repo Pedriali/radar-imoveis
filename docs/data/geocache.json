@@ -236,8 +236,8 @@
 -51.221423
 ],
 "local:alphaville": [
--23.355351,
--51.18812
+-23.351335,
+-51.188867
 ],
 "local:alphaville 2": [
 -23.35544,
@@ -635,6 +635,10 @@
 -23.313979,
 -51.160195
 ],
+"local:centro|azaleias": [
+-23.316666,
+-51.162358
+],
 "local:centro|baiadeparanagua": [
 -23.30836,
 -51.16917
@@ -964,7 +968,7 @@
 -51.16643
 ],
 "local:centro|daunak": [
--23.314292,
+-23.313615,
 -51.167803
 ],
 "local:centro|delrio": [
@@ -1002,6 +1006,10 @@
 "local:centro|dommanoel": [
 -23.324489,
 -51.154088
+],
+"local:centro|donaadelaide": [
+-23.318296,
+-51.156622
 ],
 "local:centro|donaantonieta": [
 -23.31728,
@@ -1643,6 +1651,10 @@
 -23.307696,
 -51.166415
 ],
+"local:centro|odyssei": [
+-23.30755,
+-51.17351
+],
 "local:centro|odyssey": [
 -23.30755,
 -51.17324
@@ -1688,8 +1700,12 @@
 -51.16686
 ],
 "local:centro|palmares": [
--23.303269,
--51.160104
+-23.307089,
+-51.159798
+],
+"local:centro|pampulha": [
+-23.308158,
+-51.169118
 ],
 "local:centro|para": [
 -23.314196,
@@ -2020,12 +2036,12 @@
 -51.157968
 ],
 "local:centro|pugesi": [
--23.316567,
--51.156195
+-23.316699,
+-51.156137
 ],
 "local:centro|pugesimatogrosso": [
--23.316699,
--51.156079
+-23.316436,
+-51.156195
 ],
 "local:centro|queenelizabeth": [
 -23.314593,
@@ -3031,6 +3047,10 @@
 -23.328684,
 -51.18124
 ],
+"local:palhano|arboplaenge": [
+-23.328697,
+-51.179898
+],
 "local:palhano|arch": [
 -23.333845,
 -51.183827
@@ -3131,6 +3151,10 @@
 -23.33254,
 -51.18219
 ],
+"local:palhano|comestruturacompleta": [
+-23.337287,
+-51.18606
+],
 "local:palhano|completo": [
 -23.3318,
 -51.17395
@@ -3164,7 +3188,7 @@
 -51.176042
 ],
 "local:palhano|elegance": [
--23.330896,
+-23.33068,
 -51.182417
 ],
 "local:palhano|elegancemobiliado": [
@@ -3400,7 +3424,7 @@
 -51.179139
 ],
 "local:palhano|maisonlegacy": [
--23.331165,
+-23.331241,
 -51.17956
 ],
 "local:palhano|maisonlegacyresidence": [
@@ -3544,8 +3568,8 @@
 -51.174718
 ],
 "local:palhano|sunflowersresidence": [
--23.33209,
--51.174383
+-23.332179,
+-51.174766
 ],
 "local:palhano|takabumi murata|303": [
 -23.34206,
@@ -3756,8 +3780,8 @@
 -51.207308
 ],
 "local:royalforest": [
--23.347036,
--51.212577
+-23.347032,
+-51.212654
 ],
 "local:royalforestesperanca": [
 -23.347029,
@@ -4108,8 +4132,8 @@
 -51.193102
 ],
 "local:terrasdecanaa": [
--23.326629,
--51.168066
+-23.354846,
+-51.155272
 ],
 "local:terrasdecanaahomeeresort": [
 -23.349928,
@@ -4676,6 +4700,7 @@
 -51.162123,
 "building"
 ],
+"predio:residencia": null,
 "predio:residencial": [
 -23.313269,
 -51.199028,
@@ -4701,6 +4726,8 @@
 "predio:royal park conforto": null,
 "predio:royal park residence": null,
 "predio:royal tennis": null,
+"predio:royal tennis re": null,
+"predio:royal tennis residence": null,
 "predio:royal tennis residencial": null,
 "predio:sagres": [
 -23.307922,
