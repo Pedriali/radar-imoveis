@@ -244,8 +244,8 @@
 -51.18819
 ],
 "local:alphaville2": [
--23.355536,
--51.187164
+-23.355621,
+-51.187098
 ],
 "local:alphavilleii": [
 -23.352956,
@@ -254,6 +254,10 @@
 "local:alphavilleimbuias": [
 -23.348771,
 -51.186589
+],
+"local:alphavillejacarandas": [
+-23.345534,
+-51.18637
 ],
 "local:alphavillelondrina2": [
 -23.355781,
@@ -784,8 +788,8 @@
 -51.163931
 ],
 "local:centro|cambara": [
--23.314867,
--51.164013
+-23.314895,
+-51.163899
 ],
 "local:centro|caminhoto": [
 -23.311166,
@@ -2364,8 +2368,8 @@
 -51.156195
 ],
 "local:centro|soho": [
--23.312144,
--51.169265
+-23.311414,
+-51.169353
 ],
 "local:centro|sohoparanagua": [
 -23.310845,
@@ -3335,6 +3339,10 @@
 -23.32927,
 -51.186103
 ],
+"local:palhano|joao huss|200": [
+-23.328286,
+-51.176516
+],
 "local:palhano|joao huss|380": [
 -23.32826,
 -51.17796
@@ -3424,7 +3432,7 @@
 -51.179139
 ],
 "local:palhano|maisonlegacy": [
--23.331241,
+-23.331203,
 -51.17956
 ],
 "local:palhano|maisonlegacyresidence": [
@@ -3560,6 +3568,10 @@
 -51.176116
 ],
 "local:palhano|sonneto": [
+-23.32935,
+-51.17944
+],
+"local:palhano|sonnetoresidenziale": [
 -23.32935,
 -51.17944
 ],
@@ -4451,6 +4463,11 @@
 "predio:horizonte": [
 -23.308006,
 -51.166501,
+"building"
+],
+"predio:house": [
+-23.335735,
+-51.154764,
 "building"
 ],
 "predio:igapo": [
