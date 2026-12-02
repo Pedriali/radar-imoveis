@@ -216,7 +216,7 @@
 -51.175486
 ],
 "local:acaciaimperial": [
--23.349094,
+-23.349043,
 -51.206905
 ],
 "local:acaciaimprerial": [
@@ -448,7 +448,7 @@
 -51.11496
 ],
 "local:belamanha": [
--23.35359,
+-23.353689,
 -51.181607
 ],
 "local:bellovillagio": [
@@ -1701,7 +1701,7 @@
 ],
 "local:centro|ouropreto": [
 -23.308979,
--51.16686
+-51.166788
 ],
 "local:centro|palmares": [
 -23.307089,
@@ -1726,6 +1726,10 @@
 "local:centro|paranaguasoho": [
 -23.310684,
 -51.16944
+],
+"local:centro|paranagua|1040": [
+-23.313622,
+-51.169269
 ],
 "local:centro|paranagua|1057": [
 -23.314862,
@@ -2064,8 +2068,8 @@
 -51.162114
 ],
 "local:centro|residencial": [
--23.316315,
--51.161678
+-23.315248,
+-51.164871
 ],
 "local:centro|residpetropolis": [
 -23.326493,
@@ -2201,7 +2205,7 @@
 ],
 "local:centro|santos1250": [
 -23.31699,
--51.168
+-51.167961
 ],
 "local:centro|santos125085": [
 -23.316975,
@@ -2232,8 +2236,8 @@
 -51.16812
 ],
 "local:centro|santos|1250": [
--23.317023,
--51.168005
+-23.316975,
+-51.167922
 ],
 "local:centro|santos|1259": [
 -23.317096,
@@ -2274,6 +2278,10 @@
 "local:centro|santos|78": [
 -23.306473,
 -51.16821
+],
+"local:centro|santos|915": [
+-23.314182,
+-51.168064
 ],
 "local:centro|santos|924": [
 -23.314095,
@@ -2368,8 +2376,8 @@
 -51.156195
 ],
 "local:centro|soho": [
--23.311414,
--51.169353
+-23.312144,
+-51.169265
 ],
 "local:centro|sohoparanagua": [
 -23.310845,
@@ -2484,8 +2492,8 @@
 -51.167735
 ],
 "local:centro|spotcentroresidencial": [
--23.306629,
--51.167735
+-23.306637,
+-51.168185
 ],
 "local:centro|spotdestaquesdoimovel": [
 -23.306622,
@@ -3073,7 +3081,7 @@
 ],
 "local:palhano|atrio": [
 -23.33047,
--51.182417
+-51.182759
 ],
 "local:palhano|atrioplaenge": [
 -23.333986,
@@ -3176,7 +3184,7 @@
 -51.179737
 ],
 "local:palhano|coracoralina": [
--23.332186,
+-23.33331,
 -51.180994
 ],
 "local:palhano|corbusier": [
@@ -3672,8 +3680,8 @@
 -51.182701
 ],
 "local:palhano|vertresidence": [
--23.328852,
--51.182753
+-23.329024,
+-51.182812
 ],
 "local:palhano|villasolare": [
 -23.332512,
@@ -4806,6 +4814,7 @@
 "predio:solar monet": null,
 "predio:solar montreux": null,
 "predio:solar philadelpho garcia apartamento": null,
+"predio:sonnetto residenziale": null,
 "predio:spazio la traviata": null,
 "predio:spezia": null,
 "predio:spot centro": null,
