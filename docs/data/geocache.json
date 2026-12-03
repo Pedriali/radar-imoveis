@@ -168,7 +168,7 @@
 -51.207248
 ],
 "local:Recanto do Salto": [
--23.36557,
+-23.365697,
 -51.207248
 ],
 "local:Royal Forest": [
@@ -371,6 +371,10 @@
 -23.334579,
 -51.172949
 ],
+"local:bela suica|matisseresiden": [
+-23.335476,
+-51.168745
+],
 "local:bela suica|matisseresidence": [
 -23.334579,
 -51.172949
@@ -512,8 +516,8 @@
 -51.159795
 ],
 "local:centro|alaska": [
--23.314448,
--51.161594
+-23.312109,
+-51.16672
 ],
 "local:centro|alcobaca": [
 -23.310816,
@@ -788,8 +792,8 @@
 -51.163931
 ],
 "local:centro|cambara": [
--23.314923,
--51.164013
+-23.314895,
+-51.163899
 ],
 "local:centro|caminhoto": [
 -23.311166,
@@ -2323,6 +2327,10 @@
 -23.3188,
 -51.15586
 ],
+"local:centro|scaladimilao": [
+-23.308209,
+-51.155145
+],
 "local:centro|senador souza naves|2615": [
 -23.316569,
 -51.157693
@@ -2457,7 +2465,7 @@
 ],
 "local:centro|solarrembrandt": [
 -23.312691,
--51.167726
+-51.167781
 ],
 "local:centro|solarsainthonore": [
 -23.312934,
@@ -2800,8 +2808,8 @@
 -51.244311
 ],
 "local:estanciabomtempo": [
--23.365626,
--51.206878
+-23.365851,
+-51.207248
 ],
 "local:estanciacabral": [
 -23.365931,
@@ -2896,8 +2904,8 @@
 -51.176061
 ],
 "local:guanabara|potylazarotto": [
--23.335812,
--51.17631
+-23.335884,
+-51.17635
 ],
 "local:guanabara|potylazzarotto": [
 -23.335884,
@@ -4001,7 +4009,7 @@
 ],
 "local:santa rosa|maisonvictoria": [
 -23.332786,
--51.174161
+-51.174106
 ],
 "local:santa rosa|maisonvitoria": [
 -23.332563,
@@ -4828,6 +4836,11 @@
 "predio:spezia": null,
 "predio:spot centro": null,
 "predio:spot destaques do imovel": null,
+"predio:studio": [
+-23.306187,
+-51.147383,
+"building"
+],
 "predio:sun lake": [
 -23.366573,
 -51.220339,
