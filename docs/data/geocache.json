@@ -245,7 +245,7 @@
 ],
 "local:alphaville2": [
 -23.355621,
--51.187098
+-51.187164
 ],
 "local:alphavilleii": [
 -23.352956,
@@ -424,7 +424,7 @@
 -51.163618
 ],
 "local:bela suica|terrazzadirimini": [
--23.343807,
+-23.342869,
 -51.163618
 ],
 "local:bela suica|torre": [
@@ -466,6 +466,10 @@
 "local:bom tempo": [
 -23.366126,
 -51.221356
+],
+"local:carlota ilnicki|411": [
+-23.348591,
+-51.185097
 ],
 "local:catuaiparqueresidence": [
 -23.350197,
@@ -1329,7 +1333,7 @@
 ],
 "local:centro|kennedy": [
 -23.316562,
--51.160731
+-51.160663
 ],
 "local:centro|lagodouro": [
 -23.317613,
@@ -1584,8 +1588,8 @@
 -51.152422
 ],
 "local:centro|montecarlo": [
--23.310212,
--51.163037
+-23.313788,
+-51.168064
 ],
 "local:centro|montecarloapartamento": [
 -23.306637,
@@ -1668,7 +1672,7 @@
 -51.17351
 ],
 "local:centro|odyssey": [
--23.30755,
+-23.307582,
 -51.17324
 ],
 "local:centro|odysseycentrolondrinaexcelente": [
@@ -2079,6 +2083,10 @@
 -23.30972,
 -51.169073
 ],
+"local:centro|renoir": [
+-23.316569,
+-51.170112
+],
 "local:centro|residence": [
 -23.317882,
 -51.162114
@@ -2482,6 +2490,10 @@
 "local:centro|solarsainthonore106": [
 -23.313684,
 -51.16925
+],
+"local:centro|spazioleopoldina": [
+-23.314182,
+-51.168064
 ],
 "local:centro|splendor": [
 -23.306244,
@@ -3065,7 +3077,7 @@
 ],
 "local:palhano|arbo": [
 -23.328659,
--51.18301
+-51.183003
 ],
 "local:palhano|arboarboflora": [
 -23.328659,
@@ -3160,7 +3172,7 @@
 -51.174734
 ],
 "local:palhano|champselysees": [
--23.329195,
+-23.329151,
 -51.180564
 ],
 "local:palhano|champselyseesresidence": [
@@ -3396,8 +3408,8 @@
 -51.174766
 ],
 "local:palhano|joao wyclif|420": [
--23.331818,
--51.174151
+-23.331409,
+-51.174076
 ],
 "local:palhano|kensingtongardens": [
 -23.332423,
@@ -3664,8 +3676,8 @@
 -51.17663
 ],
 "local:palhano|trianon": [
--23.328856,
--51.183426
+-23.328782,
+-51.181614
 ],
 "local:palhano|trianonplaenge": [
 -23.24976,
@@ -3692,8 +3704,8 @@
 -51.179721
 ],
 "local:palhano|vert": [
--23.328629,
--51.180973
+-23.331376,
+-51.17998
 ],
 "local:palhano|verti3quartosi": [
 -23.334435,
@@ -3748,12 +3760,12 @@
 -51.161932
 ],
 "local:prochet|oro": [
--23.340861,
--51.15455
+-23.341099,
+-51.154405
 ],
 "local:prochet|oscar": [
--23.341034,
--51.15547
+-23.340657,
+-51.156077
 ],
 "local:prochet|oscarvectra": [
 -23.340281,
@@ -4092,8 +4104,8 @@
 -51.162264
 ],
 "local:sao jorge|oro": [
--23.341142,
--51.154386
+-23.341185,
+-51.154366
 ],
 "local:sao jorge|vectragaia": [
 -23.340602,
@@ -4358,6 +4370,7 @@
 "building"
 ],
 "predio:classic": null,
+"predio:clube residencial inedito": null,
 "predio:cobertura central": null,
 "predio:coimbra": [
 -23.316221,
