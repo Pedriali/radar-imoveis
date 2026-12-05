@@ -211,6 +211,10 @@
 -23.365824,
 -51.208775
 ],
+"local:Vale das Araucárias": [
+-23.340974,
+-51.170384
+],
 "local:Ville Campestre": [
 -23.337726,
 -51.175486
@@ -524,8 +528,8 @@
 -51.159795
 ],
 "local:centro|alaska": [
--23.312109,
--51.16672
+-23.314448,
+-51.161594
 ],
 "local:centro|alcobaca": [
 -23.310816,
@@ -710,6 +714,10 @@
 "local:centro|belo horizonte|540": [
 -23.308979,
 -51.167003
+],
+"local:centro|belo horizonte|572": [
+-23.30943,
+-51.16688
 ],
 "local:centro|belo horizonte|734": [
 -23.31063,
@@ -1046,6 +1054,10 @@
 "local:centro|dunasdouradas": [
 -23.318774,
 -51.154843
+],
+"local:centro|duplex": [
+-23.316162,
+-51.163779
 ],
 "local:centro|dusoleil": [
 -23.317882,
@@ -1492,8 +1504,8 @@
 -51.162028
 ],
 "local:centro|marrocos": [
--23.309706,
--51.170263
+-23.309735,
+-51.170277
 ],
 "local:centro|martiniano do valle filhodo|575": [
 -23.31404,
@@ -1862,6 +1874,10 @@
 "local:centro|pernambuco|1117": [
 -23.318329,
 -51.162834
+],
+"local:centro|pernambuco|555": [
+-23.31316,
+-51.162482
 ],
 "local:centro|pernambuco|600": [
 -23.313531,
@@ -2464,8 +2480,8 @@
 -51.16988
 ],
 "local:centro|solariojardin": [
--23.313213,
--51.167795
+-23.313139,
+-51.168837
 ],
 "local:centro|solariojardinresidence": [
 -23.313053,
@@ -2512,8 +2528,8 @@
 -51.168064
 ],
 "local:centro|splendor": [
--23.306244,
--51.169251
+-23.30627,
+-51.16916
 ],
 "local:centro|splendorcentro": [
 -23.307959,
@@ -3097,13 +3113,17 @@
 ],
 "local:palhano|arbo": [
 -23.328659,
--51.183003
+-51.182997
 ],
 "local:palhano|arboarboflora": [
 -23.328659,
 -51.18301
 ],
 "local:palhano|arboeflora": [
+-23.328709,
+-51.179802
+],
+"local:palhano|arboefloratorrearbo": [
 -23.328709,
 -51.179802
 ],
@@ -3236,7 +3256,7 @@
 -51.179737
 ],
 "local:palhano|coracoralina": [
--23.334435,
+-23.33331,
 -51.180994
 ],
 "local:palhano|corbusier": [
@@ -3740,8 +3760,8 @@
 -51.182701
 ],
 "local:palhano|vertresidence": [
--23.329024,
--51.182812
+-23.32894,
+-51.182819
 ],
 "local:palhano|villasolare": [
 -23.332512,
@@ -3976,8 +3996,8 @@
 -51.180486
 ],
 "local:santa rosa|caracas|1101": [
--23.332528,
--51.181854
+-23.332,
+-51.181
 ],
 "local:santa rosa|caracas|1125": [
 -23.33274,
@@ -4879,6 +4899,11 @@
 "predio:sonnetto residenziale": null,
 "predio:spazio la traviata": null,
 "predio:spezia": null,
+"predio:splendor rua paranagua": [
+-23.306066,
+-51.169006,
+"building"
+],
 "predio:spot centro": null,
 "predio:spot destaques do imovel": null,
 "predio:studio": [
