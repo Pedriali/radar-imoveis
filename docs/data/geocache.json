@@ -248,7 +248,7 @@
 -51.18819
 ],
 "local:alphaville2": [
--23.355621,
+-23.355707,
 -51.187164
 ],
 "local:alphavilleii": [
@@ -984,8 +984,8 @@
 -51.166396
 ],
 "local:centro|costadocaribe": [
--23.314695,
--51.167337
+-23.314597,
+-51.167333
 ],
 "local:centro|costadouro": [
 -23.314246,
@@ -1004,8 +1004,8 @@
 -51.163511
 ],
 "local:centro|diamond": [
--23.314847,
--51.169429
+-23.314814,
+-51.169327
 ],
 "local:centro|diamondresidence": [
 -23.314814,
@@ -1760,8 +1760,8 @@
 -51.16944
 ],
 "local:centro|paranagua|1040": [
--23.313622,
--51.169269
+-23.314814,
+-51.169327
 ],
 "local:centro|paranagua|1057": [
 -23.314862,
@@ -3151,6 +3151,10 @@
 -23.334284,
 -51.182829
 ],
+"local:palhano|arquitetojulioribeiro": [
+-23.33414,
+-51.17923
+],
 "local:palhano|atrio": [
 -23.33047,
 -51.182417
@@ -3388,8 +3392,12 @@
 -51.181342
 ],
 "local:palhano|harmonie": [
--23.32964,
+-23.329503,
 -51.180745
+],
+"local:palhano|harmonieallure": [
+-23.334786,
+-51.185863
 ],
 "local:palhano|harmoniecondominio": [
 -23.329365,
@@ -3584,8 +3592,8 @@
 -51.182417
 ],
 "local:palhano|nottinghill": [
--23.334744,
--51.185575
+-23.334212,
+-51.182288
 ],
 "local:palhano|oxford": [
 -23.334749,
@@ -3896,8 +3904,8 @@
 -51.211893
 ],
 "local:royalforestreseresort": [
--23.34966,
--51.2038
+-23.347583,
+-51.209502
 ],
 "local:royalforestresidence": [
 -23.349244,
@@ -4152,7 +4160,7 @@
 -51.162264
 ],
 "local:sao jorge|oro": [
--23.341185,
+-23.341093,
 -51.154366
 ],
 "local:sao jorge|vectragaia": [
@@ -4236,8 +4244,8 @@
 -51.193102
 ],
 "local:terrasdecanaa": [
--23.354846,
--51.155272
+-23.352439,
+-51.18364
 ],
 "local:terrasdecanaahomeeresort": [
 -23.349928,
@@ -4334,6 +4342,11 @@
 "predio:alphaville jacaran": null,
 "predio:alphaville jacarandas": null,
 "predio:alphaville londrina 2": null,
+"predio:alvorada": [
+-23.31299,
+-51.160405,
+"building"
+],
 "predio:amarilis": null,
 "predio:ana carolina": null,
 "predio:andorra": null,
@@ -4432,6 +4445,7 @@
 "building"
 ],
 "predio:com lazer de verdade estilo": null,
+"predio:com piscina": null,
 "predio:comendador o": null,
 "predio:comodoro": [
 -23.312732,
