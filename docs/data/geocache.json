@@ -432,7 +432,7 @@
 -51.163618
 ],
 "local:bela suica|terrazzadirimini": [
--23.343807,
+-23.344745,
 -51.163618
 ],
 "local:bela suica|torre": [
@@ -1280,6 +1280,10 @@
 -51.161016
 ],
 "local:centro|inedito": [
+-23.306435,
+-51.164958
+],
+"local:centro|ineditoclube": [
 -23.306435,
 -51.164958
 ],
@@ -2972,8 +2976,8 @@
 -51.17635
 ],
 "local:guanabara|potylazzarotto": [
--23.335884,
--51.17635
+-23.335812,
+-51.17631
 ],
 "local:guanabara|potylazzarotto192m2total104m2": [
 -23.33607,
@@ -4652,6 +4656,11 @@
 "predio:liberty towers": null,
 "predio:lina": null,
 "predio:london village": null,
+"predio:londrina": [
+-23.317925,
+-51.157889,
+"building"
+],
 "predio:lord lovat": null,
 "predio:los angeles": null,
 "predio:maanain": null,
