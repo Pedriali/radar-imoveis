@@ -252,8 +252,8 @@
 -51.187164
 ],
 "local:alphavilleii": [
--23.352956,
--51.187631
+-23.349539,
+-51.187335
 ],
 "local:alphavilleimbuias": [
 -23.348771,
@@ -559,6 +559,10 @@
 -23.31658,
 -51.167448
 ],
+"local:centro|andira|195": [
+-23.31889,
+-51.16339
+],
 "local:centro|angelica": [
 -23.314392,
 -51.158935
@@ -780,8 +784,8 @@
 -51.166702
 ],
 "local:centro|boulevardvillage": [
--23.315485,
--51.145533
+-23.31572,
+-51.145055
 ],
 "local:centro|brasil|1351": [
 -23.32143,
@@ -1426,6 +1430,10 @@
 "local:centro|maisondetoulon": [
 -23.30722,
 -51.16784
+],
+"local:centro|maisonvernier": [
+-23.31367,
+-51.166548
 ],
 "local:centro|malvinapedriali": [
 -23.306435,
@@ -3248,12 +3256,12 @@
 -51.174734
 ],
 "local:palhano|champselysees": [
--23.329151,
--51.180564
-],
-"local:palhano|champselyseesresidence": [
 -23.32921,
 -51.180712
+],
+"local:palhano|champselyseesresidence": [
+-23.329151,
+-51.180564
 ],
 "local:palhano|chelsea": [
 -23.333073,
@@ -3440,6 +3448,10 @@
 -51.180783
 ],
 "local:palhano|hause": [
+-23.330463,
+-51.182417
+],
+"local:palhano|hauselocalizado": [
 -23.330463,
 -51.182417
 ],
@@ -3684,12 +3696,12 @@
 -51.176208
 ],
 "local:palhano|premiatto": [
--23.330165,
--51.179458
+-23.3313,
+-51.179451
 ],
 "local:palhano|premiattoresidence": [
--23.332434,
--51.179445
+-23.3313,
+-51.179451
 ],
 "local:palhano|queenspark": [
 -23.332709,
@@ -3809,7 +3821,7 @@
 ],
 "local:palhano|vertresidence": [
 -23.32894,
--51.182805
+-51.182819
 ],
 "local:palhano|villasolare": [
 -23.332467,
@@ -4371,6 +4383,7 @@
 "predio:allure 136 m2 de area": null,
 "predio:alohi": null,
 "predio:alphaville": null,
+"predio:alphaville 1": null,
 "predio:alphaville 2": null,
 "predio:alphaville i imbuias": null,
 "predio:alphaville imbuias residencia": null,
