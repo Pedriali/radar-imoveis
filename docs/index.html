@@ -3,301 +3,274 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Radar Imóveis</title>
-<meta name="theme-color" content="#050a07">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23050a07' stroke='%2339ff88' stroke-width='2'/><circle cx='16' cy='16' r='7' fill='none' stroke='%2339ff88' stroke-width='1.5' opacity='.6'/><path d='M16 16 L28 10' stroke='%2339ff88' stroke-width='2'/></svg>">
+<title>Inventário de Imóveis</title>
+<meta name="theme-color" content="#ECE5D6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M3 9h10l2-3h14v21H3z' fill='%23C9A878'/><rect x='7' y='12' width='18' height='12' fill='%23FBF7EE'/><path d='M10 16h12M10 20h8' stroke='%2323201B' stroke-width='1.5'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
 :root{
-  /* tela de radar: fósforo verde sobre fundo quase preto */
-  --bg:#050a07; --panel:#0a140e; --panel2:#0e1c13; --line:#1d3a27; --grid:rgba(57,255,136,.05);
-  --fg:#b8f5cf; --dim:#5f8f71; --green:#39ff88; --amber:#ffb03b; --red:#ff5b4a; --hi:#e6ffef;
-  --mono:'Share Tech Mono',ui-monospace,Menlo,monospace; --head:'Chakra Petch',var(--mono);
+  /* fichário: papel bege, pasta kraft, fichas creme, tinta de carimbo */
+  --papel:#ECE5D6; --kraft:#C9A878; --kraft2:#B8955F; --manila:#DCCDAF; --ficha:#FBF7EE; --ficha2:#F3ECDD;
+  --tinta:#23201B; --tinta2:#5E523F; --tinta3:#8A7C66; --linha:#DCD0BA; --linha-k:#A98A58;
+  --carimbo:#B23A2E; --azul:#2F4B6E; --verde:#4C6B35; --ocre:#9A6A1E;
+  --titulo:'Craw Modern URW','Craw Modern','DM Serif Display',Georgia,serif;
+  --sans:'IBM Plex Sans',system-ui,sans-serif; --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-html,body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--mono)}
-body{min-height:100vh;overflow-x:hidden;
-  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
-  background-size:32px 32px}
-body::after{ /* scanlines */
-  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
-  background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px)}
+html,body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--sans);font-size:15px}
+body{min-height:100vh;overflow-x:hidden}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px 48px}
 
-/* cabeçalho: tela de radar varrendo */
-header{display:flex;gap:20px;align-items:center;padding:22px 0 18px;border-bottom:1px solid var(--line)}
-header > div:nth-child(2){min-width:0;flex:1}
-/* varrer agora */
-.varrer{flex:none;align-self:flex-start;background:none;border:1px solid var(--green);color:var(--green);font-family:var(--head);
-  font-size:13px;letter-spacing:.14em;padding:9px 14px;cursor:pointer;box-shadow:0 0 10px rgba(57,255,136,.15)}
-.varrer:hover:not(:disabled){background:var(--green);color:var(--bg)}
-.varrer:disabled{border-color:var(--amber);color:var(--amber);cursor:default;animation:blink 1.6s infinite}
-.varrer:focus-visible{outline:1px solid var(--green);outline-offset:2px}
-.vz{padding:14px 16px 16px;font-size:13.5px;line-height:1.55}
-.vz ol{margin:8px 0 12px;padding-left:20px} .vz a{color:var(--green)}
-.vz input{width:100%;box-sizing:border-box;background:var(--bg);color:var(--fg);border:1px solid var(--line);font:inherit;padding:8px 10px}
-.vz input:focus{border-color:var(--green);outline:none}
-.vz .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.vz .row button{background:none;border:1px solid var(--green);color:var(--green);font:inherit;padding:7px 12px;cursor:pointer}
-.vz .row button.pri{background:var(--green);color:var(--bg)}
-.vz .err{color:var(--red);margin-top:8px;min-height:1em}
-.scope{flex:none;width:92px;height:92px;border-radius:50%;position:relative;overflow:hidden;
-  border:1.5px solid var(--green);box-shadow:0 0 18px rgba(57,255,136,.25),inset 0 0 22px rgba(57,255,136,.15);
-  background:radial-gradient(circle,transparent 0 31%,rgba(57,255,136,.35) 31.5% 32%,transparent 32.5% 64%,rgba(57,255,136,.35) 64.5% 65%,transparent 65.5%),
-             linear-gradient(transparent 49.6%,rgba(57,255,136,.3) 49.6% 50.4%,transparent 50.4%),
-             linear-gradient(90deg,transparent 49.6%,rgba(57,255,136,.3) 49.6% 50.4%,transparent 50.4%)}
-.scope::before{content:"";position:absolute;inset:0;border-radius:50%;
-  background:conic-gradient(from 0deg,rgba(57,255,136,.55),rgba(57,255,136,0) 70deg,transparent 360deg);
-  animation:sweep 3.2s linear infinite}
-.blip{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green);animation:blink 3.2s infinite}
-@keyframes sweep{to{transform:rotate(360deg)}}
-@keyframes blink{0%,100%{opacity:.15}10%{opacity:1}}
-@media (prefers-reduced-motion:reduce){.scope::before,.blip{animation:none}}
-h1{font-family:var(--head);font-weight:700;letter-spacing:.14em;margin:0;font-size:clamp(20px,4.4vw,30px);color:var(--green);text-shadow:0 0 10px rgba(57,255,136,.45)}
-.sub{color:var(--dim);font-size:13px;letter-spacing:.08em;margin-top:4px}
-.telemetry{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px;font-size:12.5px}
-.telemetry b{color:var(--green);font-weight:400}
-.lamp{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0;background:var(--green);box-shadow:0 0 6px var(--green)}
-.lamp.bad{background:var(--red);box-shadow:0 0 6px var(--red)}
-.st-ok{color:var(--green)} .st-bad{color:var(--red)} .st-warn{color:var(--amber)}
-.lamp.warn{background:var(--amber);box-shadow:0 0 6px var(--amber)}
-.st-off{color:var(--dim)} .lamp.off{background:var(--dim);box-shadow:none}
+/* cabeçalho */
+header{display:flex;gap:20px;align-items:flex-end;padding:34px 0 22px}
+header > div{min-width:0;flex:1}
+.selo{font:500 11px var(--mono);letter-spacing:.14em;color:var(--tinta3);margin:0 0 6px}
+h1{font-family:var(--titulo);font-weight:400;margin:0;font-size:clamp(30px,5.4vw,50px);line-height:1;letter-spacing:-.01em;color:var(--tinta)}
+.sub{color:var(--tinta2);font-size:13px;margin-top:10px}
+.telemetry{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font:12.5px var(--mono);color:var(--tinta2)}
+.telemetry b{color:var(--tinta);font-weight:500}
+.lamp{display:inline-block;width:7px;height:7px;margin-right:6px;vertical-align:1px;background:var(--verde)}
+.lamp.bad{background:var(--carimbo)} .lamp.warn{background:var(--ocre)} .lamp.off{background:var(--tinta3)}
+.st-ok{color:var(--verde)} .st-bad{color:var(--carimbo)} .st-warn{color:var(--ocre)} .st-off{color:var(--tinta3)}
+.varrer{flex:none;background:var(--tinta);border:none;color:var(--ficha);font:500 13px var(--sans);padding:11px 16px;cursor:pointer}
+.varrer:hover:not(:disabled){background:#3A352D}
+.varrer:disabled{background:none;color:var(--tinta2);box-shadow:inset 0 0 0 1px var(--tinta3);cursor:default}
+.varrer:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
+.vz{padding:14px 18px 18px;font-size:14px;line-height:1.55}
+.vz ol{margin:8px 0 12px;padding-left:20px} .vz a{color:var(--azul)}
+.vz input{width:100%;background:var(--papel);color:var(--tinta);border:none;border-bottom:1px solid var(--tinta3);font:14px var(--mono);padding:9px 4px}
+.vz input:focus{outline:none;border-bottom-color:var(--tinta)}
+.vz .row{display:flex;gap:12px;margin-top:12px;flex-wrap:wrap}
+.vz .row button{background:var(--tinta);border:none;color:var(--ficha);font:500 13px var(--sans);padding:9px 14px;cursor:pointer}
+.vz .err{color:var(--carimbo);margin-top:8px;min-height:1em}
 
-/* abas */
-.tabs{display:flex;gap:0;margin-top:18px;border-bottom:1px solid var(--line);overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
-.tabs button{background:none;border:1px solid transparent;border-bottom:none;color:var(--dim);font-family:var(--head);
-  font-weight:500;font-size:14px;letter-spacing:.16em;padding:10px 16px;cursor:pointer;white-space:nowrap;margin-bottom:-1px}
-.tabs button:hover{color:var(--fg)}
-.tabs button[aria-selected="true"]{color:var(--green);border-color:var(--line);background:var(--panel);
-  border-bottom:1px solid var(--panel);text-shadow:0 0 8px rgba(57,255,136,.4)}
-.tabs button:focus-visible{outline:1px solid var(--green)}
-.tabs .n{font-family:var(--mono);font-size:11px;margin-left:6px;color:var(--dim)}
+/* abas = orelhas das pastas */
+.tabs{display:flex;gap:2px;align-items:flex-end;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-left:6px}
+.tabs button{flex:none;background:var(--manila);border:none;color:var(--tinta2);font:500 13.5px var(--sans);padding:10px 22px 8px;
+  cursor:pointer;white-space:nowrap;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 100%,0 100%)}
+.tabs button:hover{color:var(--tinta);background:#D4C3A0}
+.tabs button[aria-selected="true"]{background:var(--kraft);color:var(--tinta);padding:12px 22px 9px}
+.tabs button:focus-visible{outline:2px solid var(--azul);outline-offset:-4px}
+.tabs .n{font:400 11px var(--mono);margin-left:8px;color:var(--tinta3)}
+.tabs button[aria-selected="true"] .n{color:#5A4526}
+
+/* a pasta aberta */
+.pasta{background:var(--kraft);padding:18px 18px 28px}
 
 /* controles */
-.controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
-.controls input,.controls select{background:var(--panel);color:var(--fg);border:1px solid var(--line);font:inherit;font-size:14px;
-  padding:10px 12px;border-radius:2px;outline:none}
+.controls{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 4px}
+.controls input,.controls select{background:var(--ficha);color:var(--tinta);border:none;font:14px var(--sans);padding:11px 12px;border-radius:0;outline:none}
 .controls input{flex:1 1 260px;min-width:0}
-.controls select{max-width:100%}
-.controls input::placeholder{color:var(--dim)}
-.controls input:focus,.controls select:focus{border-color:var(--green);box-shadow:0 0 0 1px var(--green)}
-
-/* seções */
-.sec{margin-top:26px}
-.sec h2{font-family:var(--head);font-weight:500;font-size:15px;letter-spacing:.2em;margin:0 0 12px;
-  display:flex;align-items:center;gap:10px;color:var(--green)}
-.sec h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-.sec h2 .n{color:var(--bg);background:var(--green);padding:1px 7px;font-size:12px;letter-spacing:.05em}
-.sec.old h2{color:var(--dim)} .sec.old h2 .n{background:var(--dim)}
-.empty{color:var(--dim);border:1px dashed var(--line);padding:18px;font-size:13.5px}
-
-/* cards = alvos */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
-.card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);
-  text-decoration:none;cursor:pointer;transition:border-color .15s,transform .15s}
-.card:hover,.card:focus-visible{border-color:var(--green);transform:translateY(-2px);outline:none}
-.card::before,.card::after{content:"";position:absolute;width:12px;height:12px;border-color:var(--green);border-style:solid;opacity:.7;z-index:2}
-.card::before{top:-1px;left:-1px;border-width:2px 0 0 2px}
-.card::after{bottom:-1px;right:-1px;border-width:0 2px 2px 0}
-.thumb{position:relative;aspect-ratio:3/2;background:var(--panel2);overflow:hidden}
-.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.85) contrast(1.05)}
-.thumb .noimg{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim);font-size:12px;letter-spacing:.15em}
-.tag,.stamp{position:absolute;background:rgba(5,10,7,.85);border:1px solid var(--green);color:var(--green);
-  font-size:11px;letter-spacing:.12em;padding:2px 6px}
-.stamp{top:8px;left:8px;background:var(--green);color:var(--bg);box-shadow:0 0 10px rgba(57,255,136,.5)}
-.stamp.re{background:var(--amber);border-color:var(--amber);box-shadow:none}
-.novo-anuncio{color:var(--amber);font-weight:700;margin-right:4px}
-.tag.age{top:8px;right:8px;border-color:var(--amber);color:var(--amber)}
-.tag.dup{bottom:8px;left:8px}
-.tag.tipo{bottom:8px;right:8px;border-color:var(--fg);color:var(--fg)}
-.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.name{font-family:var(--head);font-weight:700;font-size:17px;color:var(--hi);line-height:1.2}
-.name.unk{color:var(--fg);font-weight:500;font-size:15px}
-.loc{color:var(--dim);font-size:12.5px;margin-top:-4px}
-.price{font-family:var(--head);font-weight:700;font-size:24px;color:var(--amber);text-shadow:0 0 12px rgba(255,176,59,.3)}
-.price small{font-size:12px;color:var(--dim);font-weight:500;margin-left:6px;text-decoration:line-through;text-shadow:none}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.specs div{padding:7px 0;text-align:center;font-size:15px;color:var(--hi)}
-.specs div+div{border-left:1px solid var(--line)}
-.specs .wide{grid-column:span 4}
-.specs span{display:block;font-size:10.5px;letter-spacing:.12em;color:var(--dim)}
-.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--dim);margin-top:auto}
-.foot .go{color:var(--green)}
-.src{color:var(--fg);font-size:11px;letter-spacing:.06em;line-height:1.5}
-.foot.portais{margin-top:0}
-/* aviso de preço abaixo da média do condomínio/prédio */
-.alerta{display:flex;gap:8px;align-items:baseline;border:1px solid var(--green);background:rgba(57,255,136,.08);color:var(--green);
-  padding:6px 10px;font-size:12.5px;letter-spacing:.04em;line-height:1.3;box-shadow:0 0 12px rgba(57,255,136,.18)}
-.alerta b{font-family:var(--head);font-weight:700;font-size:14px;white-space:nowrap;text-shadow:0 0 8px rgba(57,255,136,.6)}
-.alerta.susp{border-color:var(--amber);background:rgba(255,176,59,.08);color:var(--amber);box-shadow:none}
-.alerta.susp b{text-shadow:none}
-.media{font-size:12px;color:var(--dim)}
-
-/* diálogo */
-dialog{background:var(--panel);color:var(--fg);border:1px solid var(--green);padding:0;width:min(460px,calc(100vw - 32px));
-  box-shadow:0 0 30px rgba(57,255,136,.2);font-family:var(--mono)}
-dialog::backdrop{background:rgba(0,0,0,.7)}
-.dlg-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line)}
-.dlg-h b{font-family:var(--head);color:var(--hi);font-size:16px;display:block}
-.dlg-h span{color:var(--dim);font-size:12px}
-.dlg-x{background:none;border:1px solid var(--line);color:var(--fg);font:inherit;cursor:pointer;padding:2px 9px}
-.dlg-x:hover{border-color:var(--green);color:var(--green)}
-.paths{list-style:none;margin:0;padding:8px}
-.paths a{display:grid;grid-template-columns:110px 1fr auto;gap:10px;align-items:center;padding:11px 10px;text-decoration:none;border:1px solid transparent}
-.paths a:hover,.paths a:focus-visible{border-color:var(--green);outline:none;background:var(--panel2)}
-.paths .p{color:var(--green);letter-spacing:.08em;font-size:13px}
-.paths .d{color:var(--dim);font-size:12.5px}
-.paths .d em{font-style:normal;color:var(--amber)}
-.paths .go{color:var(--green)}
-
-/* painel do prédio (mapa): ficha do Diário dos Imóveis + imóveis do radar no prédio */
-dialog.pr{width:min(1060px,calc(100vw - 32px));max-height:calc(100vh - 32px)}
-.pr-b{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0}
-.pr-f,.pr-u{padding:14px 16px;min-width:0;max-height:calc(100vh - 110px);overflow:auto}
-.pr-u{border-left:1px solid var(--line)}
-.pr-b h3{font-family:var(--head);font-size:13px;letter-spacing:.1em;color:var(--green);margin:0 0 10px}
-.fatos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-bottom:12px}
-.fatos div{border:1px solid var(--line);background:var(--panel2);padding:7px 9px;font-size:14px;color:var(--hi)}
-.fatos span{display:block;font-size:10.5px;letter-spacing:.08em;color:var(--dim);margin-bottom:2px}
-.pr-end{font-size:12.5px;color:var(--dim);margin-bottom:12px}
-.pr-btn{background:var(--panel2);border:1px solid var(--green);color:var(--green);font:13px var(--head);letter-spacing:.06em;cursor:pointer;padding:8px 12px;width:100%}
-.pr-btn:hover{background:var(--green);color:var(--bg)}
-.galeria{margin-top:10px}
-.galeria .grande{position:relative;background:#000;border:1px solid var(--line);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
-.galeria .grande img{max-width:100%;max-height:100%;object-fit:contain}
-.galeria .grande button{position:absolute;top:50%;transform:translateY(-50%);background:rgba(5,10,7,.8);border:1px solid var(--line);color:var(--green);font-size:22px;cursor:pointer;padding:6px 11px}
-.galeria .grande .ant{left:6px} .galeria .grande .prox{right:6px}
-.galeria .grande .cont{position:absolute;bottom:6px;right:8px;font-size:11px;color:var(--dim);background:rgba(5,10,7,.8);padding:1px 6px}
-.miniaturas{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
-.miniaturas img{width:74px;height:56px;object-fit:cover;border:1px solid var(--line);cursor:pointer;flex:none;opacity:.7}
-.miniaturas img.on,.miniaturas img:hover{border-color:var(--green);opacity:1}
-.pr-lazer{font-size:12.5px;color:var(--fg);margin-bottom:12px;line-height:1.6}
-.pr-lazer span{display:block;font-size:10.5px;letter-spacing:.08em;color:var(--dim)}
-.pr-txt{margin-top:10px;font-size:12.5px;color:var(--dim)}
-.pr-txt summary{cursor:pointer;color:var(--fg)}
-.pr-txt pre{white-space:pre-wrap;font:inherit;margin:8px 0 0;max-height:260px;overflow:auto}
-.pr-cred{margin-top:12px;font-size:11.5px;color:var(--dim)} .pr-cred a{color:var(--green)}
-.uni{border:1px solid var(--line);background:var(--panel2);padding:10px;margin-bottom:10px}
-.uni .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
-.uni .pz{font-family:var(--head);color:var(--hi);font-size:17px}
-.uni .pz small{color:var(--dim);text-decoration:line-through;font-size:12px;margin-left:6px}
-.uni .sp{font-size:12.5px;color:var(--dim)}
-.uni .et{display:inline-block;font-size:10.5px;letter-spacing:.08em;padding:1px 6px;margin-right:4px;border:1px solid var(--green);color:var(--green)}
-.uni .et.re{border-color:var(--amber);color:var(--amber)} .uni .et.abx{border-color:var(--amber);color:var(--bg);background:var(--amber)}
-.uni ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.uni li a{display:inline-block;border:1px solid var(--line);padding:4px 8px;font-size:12px;text-decoration:none;color:var(--fg)}
-.uni li a:hover{border-color:var(--green);color:var(--green)}
-.uni li a em{font-style:normal;color:var(--amber)} .uni li a b{color:var(--amber);font-weight:400}
-.pr-vazio{color:var(--dim);font-size:13px}
-@media (max-width:760px){.pr-b{grid-template-columns:1fr;max-height:calc(100vh - 110px);overflow:auto}
-  .pr-f,.pr-u{max-height:none;overflow:visible}.pr-u{border-left:none;border-top:1px solid var(--line)}}
-.pop button.sec{background:#fff;color:#1a73e8;border:1px solid #dadce0}
-.pop button.sec:hover{background:#f1f3f4;box-shadow:none}
+.controls select{max-width:100%;cursor:pointer}
+.controls input::placeholder{color:var(--tinta3)}
+.controls input:focus-visible,.controls select:focus-visible{outline:2px solid var(--azul);outline-offset:-2px}
 
 /* lista × mapa */
-.vista{display:flex;border:1px solid var(--line)}
-.vista button{background:var(--panel);color:var(--dim);border:none;font-family:var(--head);font-weight:500;font-size:13px;
-  letter-spacing:.16em;padding:0 14px;cursor:pointer;min-height:42px}
-.vista button+button{border-left:1px solid var(--line)}
-.vista button[aria-pressed="true"]{background:var(--green);color:var(--bg)}
-.vista button:focus-visible{outline:1px solid var(--green);outline-offset:2px}
+.vista{display:flex;align-items:center;gap:16px;padding:0 6px}
+.vista button{background:none;border:none;color:#5A4526;font:500 13.5px var(--sans);padding:6px 0;cursor:pointer;border-bottom:2px solid transparent}
+.vista button[aria-pressed="true"]{color:var(--tinta);border-bottom-color:var(--tinta)}
+.vista button:focus-visible{outline:2px solid var(--azul);outline-offset:2px}
 
-/* mapa: Londrina em mapa claro, no estilo do Google (fundo Esri World Street Map) */
+/* seções */
+.sec{margin-top:30px}
+.sec h2{font-family:var(--titulo);font-weight:400;font-size:24px;margin:0 0 14px;display:flex;align-items:baseline;gap:12px;color:var(--tinta)}
+.sec h2 .n{font:500 12px var(--mono);color:#5A4526}
+.sec h2::after{content:"";flex:1;align-self:center;height:1px;background:var(--linha-k)}
+.sec.old h2{color:#3E3220}
+.empty{color:var(--tinta2);background:var(--ficha2);padding:18px;font-size:14px}
+
+/* fichas */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--ficha);text-decoration:none;cursor:pointer;
+  box-shadow:0 1px 0 rgba(60,40,10,.18);transition:transform .15s}
+.grid .card:nth-child(3n+1){transform:rotate(-.4deg)} .grid .card:nth-child(3n+2){transform:rotate(.3deg)}
+.grid .card:hover,.grid .card:focus-visible{transform:translateY(-3px);outline:none;box-shadow:0 6px 14px -8px rgba(60,40,10,.5)}
+.card:focus-visible{outline:2px solid var(--azul)!important;outline-offset:3px}
+.thumb{position:relative;aspect-ratio:3/2;background:var(--ficha2);overflow:hidden;margin:10px 10px 0}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9) sepia(.06)}
+.thumb .noimg{position:absolute;inset:0;display:grid;place-items:center;color:var(--tinta3);font:11px var(--mono);letter-spacing:.12em}
+.tag{position:absolute;background:var(--ficha);color:var(--tinta);font:500 10.5px var(--mono);letter-spacing:.04em;padding:3px 7px}
+.tag.age{top:8px;right:8px}
+.tag.dup{bottom:8px;left:8px}
+.tag.tipo{bottom:8px;right:8px}
+.stamp{position:absolute;z-index:3;top:10px;left:10px;font:500 11px var(--mono);letter-spacing:.14em;color:var(--carimbo);
+  background:rgba(251,247,238,.92);border:2px double var(--carimbo);padding:3px 8px;transform:rotate(-6deg)}
+.stamp.re{color:var(--azul);border-color:var(--azul)}
+.novo-anuncio{color:var(--carimbo);font-weight:500;margin-right:4px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.name{font-family:var(--titulo);font-weight:400;font-size:20px;color:var(--tinta);line-height:1.15}
+.name.unk{font-family:var(--sans);font-size:14.5px;color:var(--tinta2)}
+.loc{color:var(--tinta2);font-size:12.5px;margin-top:-4px}
+.price{font:500 21px var(--mono);color:var(--tinta);letter-spacing:-.02em}
+.price small{font-size:12px;color:var(--tinta3);font-weight:400;margin-left:8px;text-decoration:line-through}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.specs div{padding:7px 0;text-align:center;font:15px var(--mono);color:var(--tinta)}
+.specs div+div{border-left:1px solid var(--linha)}
+.specs .wide{grid-column:span 4}
+.specs span{display:block;font:10px var(--sans);letter-spacing:.08em;color:var(--tinta3);margin-top:1px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font:12px var(--mono);color:var(--tinta2);margin-top:auto}
+.foot .go{color:var(--azul);font-family:var(--sans);font-weight:500}
+.src{color:var(--tinta3);font:10.5px var(--mono);letter-spacing:.04em;line-height:1.5}
+.foot.portais{margin-top:0}
+/* preço abaixo da média: anotação a tinta, sem caixa */
+.alerta{display:flex;gap:8px;align-items:baseline;color:var(--verde);font-size:12.5px;line-height:1.35;
+  padding:5px 0;border-top:1px dashed var(--linha);border-bottom:1px dashed var(--linha)}
+.alerta b{font:500 14px var(--mono);white-space:nowrap}
+.alerta.susp{color:var(--ocre)}
+.media{font-size:12px;color:var(--tinta3)}
+
+/* diálogos: uma folha sobre a mesa */
+dialog{background:var(--ficha);color:var(--tinta);border:none;padding:0;width:min(480px,calc(100vw - 32px));
+  box-shadow:0 18px 50px -20px rgba(40,25,5,.55);font-family:var(--sans)}
+dialog::backdrop{background:rgba(52,40,22,.45)}
+.dlg-h{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:16px 18px 12px;border-bottom:3px double var(--linha)}
+.dlg-h b{font-family:var(--titulo);font-weight:400;color:var(--tinta);font-size:22px;display:block;line-height:1.15}
+.dlg-h span{color:var(--tinta2);font-size:12.5px}
+.dlg-x{background:none;border:none;color:var(--tinta2);font:16px var(--sans);cursor:pointer;padding:2px 6px}
+.dlg-x:hover{color:var(--tinta)}
+.paths{list-style:none;margin:0;padding:6px 18px 12px}
+.paths li+li{border-top:1px solid var(--linha)}
+.paths a{display:grid;grid-template-columns:120px 1fr auto;gap:10px;align-items:center;padding:12px 4px;text-decoration:none}
+.paths a:hover,.paths a:focus-visible{background:var(--ficha2);outline:none}
+.paths .p{color:var(--tinta);font:500 12px var(--mono);letter-spacing:.04em}
+.paths .d{color:var(--tinta2);font-size:13px}
+.paths .d em{font-style:normal;color:var(--tinta);font-family:var(--mono)}
+.paths .go{color:var(--azul)}
+
+/* painel do prédio */
+dialog.pr{width:min(1060px,calc(100vw - 32px));max-height:calc(100vh - 32px)}
+.pr-b{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0}
+.pr-f,.pr-u{padding:16px 18px;min-width:0;max-height:calc(100vh - 120px);overflow:auto}
+.pr-u{background:var(--ficha2)}
+.pr-b h3{font:500 11px var(--mono);letter-spacing:.14em;color:var(--tinta3);margin:0 0 12px}
+.fatos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:0;margin-bottom:14px;border-top:1px solid var(--linha)}
+.fatos div{border-bottom:1px solid var(--linha);padding:8px 4px;font:14px var(--mono);color:var(--tinta)}
+.fatos span{display:block;font:10px var(--sans);letter-spacing:.08em;color:var(--tinta3);margin-bottom:2px}
+.pr-end{font-size:13px;color:var(--tinta2);margin-bottom:12px}
+.pr-btn{background:var(--tinta);border:none;color:var(--ficha);font:500 13px var(--sans);cursor:pointer;padding:10px 12px;width:100%}
+.pr-btn:hover{background:#3A352D}
+.galeria{margin-top:10px}
+.galeria .grande{position:relative;background:#2A2620;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center}
+.galeria .grande img{max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in}
+.galeria .grande button{position:absolute;top:50%;transform:translateY(-50%);background:var(--ficha);border:none;color:var(--tinta);font-size:22px;cursor:pointer;padding:4px 12px}
+.galeria .grande .ant{left:8px} .galeria .grande .prox{right:8px}
+.galeria .grande .cont{position:absolute;bottom:8px;right:8px;font:11px var(--mono);color:var(--tinta);background:var(--ficha);padding:2px 7px}
+.miniaturas{display:flex;gap:6px;overflow-x:auto;padding:8px 0}
+.miniaturas img{width:74px;height:56px;object-fit:cover;cursor:pointer;flex:none;opacity:.6;outline:2px solid transparent;outline-offset:-2px}
+.miniaturas img.on,.miniaturas img:hover{opacity:1;outline-color:var(--tinta)}
+.pr-lazer{font-size:13px;color:var(--tinta);margin-bottom:14px;line-height:1.6}
+.pr-lazer span{display:block;font:10px var(--sans);letter-spacing:.08em;color:var(--tinta3)}
+.pr-txt{margin-top:12px;font-size:13px;color:var(--tinta2)}
+.pr-txt summary{cursor:pointer;color:var(--tinta)}
+.pr-txt pre{white-space:pre-wrap;font:12.5px/1.55 var(--mono);margin:8px 0 0;max-height:260px;overflow:auto}
+.pr-cred{margin-top:14px;font-size:12px;color:var(--tinta3)} .pr-cred a{color:var(--azul)}
+.uni{background:var(--ficha);padding:12px;margin-bottom:10px}
+.uni .top{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.uni .pz{font:500 17px var(--mono);color:var(--tinta)}
+.uni .pz small{color:var(--tinta3);text-decoration:line-through;font-size:12px;margin-left:6px;font-weight:400}
+.uni .sp{font-size:12.5px;color:var(--tinta2);margin-top:2px}
+.uni .et{display:inline-block;font:500 10px var(--mono);letter-spacing:.1em;padding:1px 6px;margin-left:4px;color:var(--carimbo);border:1.5px solid var(--carimbo)}
+.uni .et.re{color:var(--azul);border-color:var(--azul)} .uni .et.abx{color:var(--verde);border-color:var(--verde)}
+.uni ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 14px}
+.uni li a{font-size:12.5px;text-decoration:none;color:var(--tinta2);border-bottom:1px solid var(--linha)}
+.uni li a:hover{color:var(--azul);border-bottom-color:var(--azul)}
+.uni li a em{font-style:normal;color:var(--tinta);font-family:var(--mono)} .uni li a b{color:var(--carimbo);font-weight:500}
+.pr-vazio{color:var(--tinta2);font-size:13px}
+@media (max-width:760px){.pr-b{grid-template-columns:1fr;max-height:calc(100vh - 120px);overflow:auto}
+  .pr-f,.pr-u{max-height:none;overflow:visible}}
+
+/* mapa: Londrina num mapa claro, levemente amarelado para combinar com o papel */
 #sec-map{margin-top:18px}
-.mapbox{position:relative;height:min(72vh,720px);min-height:380px;border:1px solid var(--line);border-radius:8px;
-  overflow:hidden;background:#f2efe9}
-#mapa{position:absolute;inset:0;background:#f2efe9}
-.hud{position:absolute;z-index:600;pointer-events:none;font:12.5px/1.6 Roboto,"Helvetica Neue",Arial,sans-serif;color:#3c4043;
-  background:#fff;border-radius:8px;padding:8px 12px;box-shadow:0 1px 4px rgba(0,0,0,.3)}
-.hud b{color:#202124}
+.mapbox{position:relative;height:min(72vh,720px);min-height:380px;border:8px solid var(--ficha);overflow:hidden;background:#EEE8DA}
+#mapa{position:absolute;inset:0;background:#EEE8DA}
+#mapa .leaflet-tile-pane{filter:sepia(.1) saturate(.6) brightness(1.03)}
+.hud{position:absolute;z-index:600;pointer-events:none;font:12px/1.65 var(--sans);color:var(--tinta2);background:var(--ficha);padding:8px 12px}
+.hud b{color:var(--tinta);font-family:var(--mono)}
 .hud.tl{top:10px;left:10px} .hud.bl{bottom:24px;left:10px}
-.hud i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:1.5px solid #fff;
-  box-shadow:0 0 0 1px rgba(0,0,0,.25)}
-.hud .k1{background:#1a73e8} .hud .k2{background:#f29900} .hud .k3{background:#ea4335} .hud .k4{background:#9aa0a6}
+.hud i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;vertical-align:-1px;border:1.5px solid var(--ficha);box-shadow:0 0 0 1px rgba(0,0,0,.2)}
+.hud .k1{background:var(--carimbo)} .hud .k2{background:var(--verde)} .hud .k3{background:var(--azul)} .hud .k4{background:#A39882}
 
-/* alvos: alfinetes (cor por situação) */
+/* alfinetes (cor por situação) */
 .alvo{background:none;border:none}
-.alvo svg{display:block;width:26px;height:36px;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35));transition:transform .12s;transform-origin:50% 100%}
-.alvo .pin{fill:#ea4335;stroke:#b31412;stroke-width:1}
-.alvo.abx .pin{fill:#f29900;stroke:#b06f00}
-.alvo.novo .pin{fill:#1a73e8;stroke:#0b57d0}
-.alvo.aprox .pin{fill:#9aa0a6;stroke:#5f6368}
+.alvo svg{display:block;width:26px;height:36px;filter:drop-shadow(0 1px 1.5px rgba(40,25,5,.4));transition:transform .12s;transform-origin:50% 100%}
+.alvo .pin{fill:var(--azul);stroke:#1E344F;stroke-width:1}
+.alvo.abx .pin{fill:var(--verde);stroke:#334A22}
+.alvo.novo .pin{fill:var(--carimbo);stroke:#7E271E}
+.alvo.aprox .pin{fill:#A39882;stroke:#6F6553}
 .alvo.aprox svg{opacity:.85;transform:scale(.8)}
-.alvo .miolo{fill:#fff}
+.alvo .miolo{fill:var(--ficha)}
 .alvo:hover svg{transform:scale(1.18)}
-/* de longe (zoom < 15): bolinhas, como o Google faz com muitos resultados; de perto, alfinetes */
 .alvo i{display:none;position:absolute;left:50%;bottom:-5px;width:10px;height:10px;margin-left:-5px;border-radius:50%;
-  background:#ea4335;border:2px solid #fff;box-shadow:0 1px 2px rgba(0,0,0,.4)}
-.alvo.abx i{background:#f29900} .alvo.novo i{background:#1a73e8;width:15px;height:15px;margin-left:-7.5px;bottom:-7.5px}
-.alvo.aprox i{background:#9aa0a6}
+  background:var(--azul);border:2px solid var(--ficha);box-shadow:0 1px 2px rgba(0,0,0,.4)}
+.alvo.abx i{background:var(--verde)} .alvo.novo i{background:var(--carimbo);width:15px;height:15px;margin-left:-7.5px;bottom:-7.5px}
+.alvo.aprox i{background:#A39882}
 .longe .alvo svg{display:none} .longe .alvo i{display:block}
 .longe .alvo:hover i{transform:scale(1.4)}
 .longe .alvo.novo::after{bottom:-10px;height:26px}
 .alvo.novo::after{content:"";position:absolute;left:50%;bottom:-2px;width:26px;height:10px;margin-left:-13px;border-radius:50%;
-  border:2px solid #1a73e8;animation:ping 1.8s ease-out infinite}
+  border:2px solid var(--carimbo);animation:ping 1.8s ease-out infinite}
 @keyframes ping{from{transform:scale(.3);opacity:1}to{transform:scale(1.6);opacity:0}}
-@media (prefers-reduced-motion:reduce){.alvo.novo::after{animation:none}}
+@media (prefers-reduced-motion:reduce){.alvo.novo::after{animation:none}.card{transition:none}}
 
-.leaflet-container{font-family:Roboto,"Helvetica Neue",Arial,sans-serif}
+.leaflet-container{font-family:var(--sans)}
 .leaflet-control-attribution{font-size:10px}
-.leaflet-bar{border:none!important;box-shadow:0 1px 4px rgba(0,0,0,.3)!important;border-radius:8px!important;overflow:hidden}
-.leaflet-bar a{background:#fff!important;color:#5f6368!important;border-color:#e8eaed!important;width:36px!important;height:36px!important;
-  line-height:36px!important;font-size:20px!important}
-.leaflet-bar a:hover{background:#f1f3f4!important;color:#202124!important}
-.leaflet-popup-content-wrapper{background:#fff;color:#202124;border-radius:10px;padding:0;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.3)}
-.leaflet-popup-tip{background:#fff}
+.leaflet-bar{border:none!important;box-shadow:0 1px 3px rgba(40,25,5,.3)!important;border-radius:0!important;overflow:hidden}
+.leaflet-bar a{background:var(--ficha)!important;color:var(--tinta)!important;border-color:var(--linha)!important;width:36px!important;height:36px!important;
+  line-height:36px!important;font-size:20px!important;border-radius:0!important}
+.leaflet-bar a:hover{background:var(--ficha2)!important}
+.leaflet-popup-content-wrapper{background:var(--ficha);color:var(--tinta);border-radius:0;padding:0;overflow:hidden;box-shadow:0 10px 30px -10px rgba(40,25,5,.55)}
+.leaflet-popup-tip{background:var(--ficha)}
 .leaflet-popup-content{margin:0;width:250px!important}
-.leaflet-container a.leaflet-popup-close-button{color:#fff;text-shadow:0 0 3px rgba(0,0,0,.8);font-size:22px;top:4px;right:6px}
-.pop img{display:block;width:100%;height:130px;object-fit:cover}
+.leaflet-container a.leaflet-popup-close-button{color:var(--tinta);background:var(--ficha);font-size:20px;top:6px;right:6px;width:26px;height:26px;line-height:24px}
+.pop img{display:block;width:calc(100% - 16px);height:130px;object-fit:cover;margin:8px 8px 0}
 .pop .pb{padding:10px 14px 14px;display:flex;flex-direction:column;gap:4px}
-.pop .name{font:500 16px/1.25 Roboto,"Helvetica Neue",Arial,sans-serif;color:#202124}
-.pop .name.unk{color:#5f6368;font-weight:400}
-.pop .loc{margin:0;font-size:12.5px;color:#5f6368}
-.pop .price{font:500 20px/1.2 Roboto,"Helvetica Neue",Arial,sans-serif;color:#188038;text-shadow:none}
-.pop .price small{color:#80868b}
-.pop .ln{font-size:12.5px;color:#3c4043} .pop .aprox{font-size:11.5px;color:#b06f00}
-.pop .alerta{font-size:12px;padding:5px 8px;border-radius:6px;border-color:#188038;background:#e6f4ea;color:#137333;box-shadow:none}
-.pop .alerta b{text-shadow:none}
-.pop .alerta.susp{border-color:#f29900;background:#fef7e0;color:#b06f00}
-.pop button{margin-top:6px;background:#1a73e8;border:none;border-radius:18px;color:#fff;font:500 13px Roboto,"Helvetica Neue",Arial,sans-serif;
-  padding:8px;cursor:pointer}
-.pop button:hover{background:#1765cc;box-shadow:0 1px 3px rgba(0,0,0,.3)}
-.vazio-mapa{position:absolute;inset:0;z-index:650;display:grid;place-items:center;color:#5f6368;font-size:13px;pointer-events:none}
+.pop .name{font-size:18px}
+.pop .loc{margin:0;font-size:12.5px}
+.pop .price{font-size:18px}
+.pop .ln{font:12px var(--mono);color:var(--tinta2)} .pop .aprox{font-size:11.5px;color:var(--ocre)}
+.pop .alerta{font-size:12px}
+.pop button{margin-top:6px;background:var(--tinta);border:none;color:var(--ficha);font:500 13px var(--sans);padding:9px;cursor:pointer}
+.pop button:hover{background:#3A352D}
+.pop button.sec{background:none;color:var(--tinta);box-shadow:inset 0 0 0 1px var(--tinta3)}
+.pop button.sec:hover{background:var(--ficha2)}
+.vazio-mapa{position:absolute;inset:0;z-index:650;display:grid;place-items:center;color:var(--tinta2);font-size:13px;pointer-events:none}
 
-footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:14px;line-height:1.6}
+footer{margin-top:36px;color:var(--tinta2);font-size:12.5px;border-top:1px solid var(--linha-k);padding-top:14px;line-height:1.65}
 
 @media (max-width:560px){
-  header{gap:14px;flex-wrap:wrap}
+  header{gap:14px;flex-wrap:wrap;padding-top:24px}
   .varrer{width:100%}
-  .scope{width:64px;height:64px}
+  .pasta{padding:14px 10px 22px;margin:0 -16px}
+  .tabs{margin:0 -16px;padding-left:10px}
   .grid{grid-template-columns:1fr}
+  .controls input{flex-basis:100%}
+  .controls select{flex:1 1 0;min-width:0}
+  .vista{margin-left:auto}
+  .sec h2{font-size:21px}
 }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="scope" aria-hidden="true">
-      <i class="blip" style="top:28%;left:62%;animation-delay:.5s"></i>
-      <i class="blip" style="top:66%;left:30%;animation-delay:1.9s"></i>
-      <i class="blip" style="top:44%;left:76%;animation-delay:.9s"></i>
-    </div>
     <div>
-      <h1>RADAR IMÓVEIS</h1>
+      <p class="selo">LONDRINA · PR</p>
+      <h1>Inventário de Imóveis</h1>
       <div class="sub" id="sub"></div>
       <div class="telemetry" id="tele">Carregando dados…</div>
       <div class="telemetry st-bad" id="vz-msg" hidden></div>
     </div>
-    <button type="button" class="varrer" id="varrer" title="Pede uma varredura agora ao GitHub (leva uns 20–30 minutos)">VARRER AGORA</button>
+    <button type="button" class="varrer" id="varrer" title="Pede uma varredura agora ao GitHub (leva uns 10–20 minutos)">Atualizar agora</button>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Buscas" id="tabs"></nav>
 
+  <div class="pasta">
   <div class="controls">
     <input id="q" type="search" placeholder="Buscar prédio, bairro, rua…" aria-label="Buscar">
     <select id="tipo" aria-label="Tipo de imóvel" hidden>
@@ -315,8 +288,8 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
       <option value="abx" hidden>Mais abaixo da média</option>
     </select>
     <div class="vista" role="group" aria-label="Visualização">
-      <button type="button" data-v="lista" aria-pressed="true">LISTA</button>
-      <button type="button" data-v="mapa" aria-pressed="false">MAPA</button>
+      <button type="button" data-v="lista" aria-pressed="true">Lista</button>
+      <button type="button" data-v="mapa" aria-pressed="false">Mapa</button>
     </div>
   </div>
 
@@ -330,27 +303,28 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
   </section>
 
   <section class="sec" id="sec-new">
-    <h2><span class="t">ALVOS NOVOS</span> <span class="n" id="n-new">0</span></h2>
+    <h2><span class="t">Fichas novas</span> <span class="n" id="n-new">0</span></h2>
     <div class="grid" id="g-new"></div>
   </section>
   <section class="sec" id="sec-re">
-    <h2><span class="t">NOVOS ANÚNCIOS DE IMÓVEIS JÁ VISTOS</span> <span class="n" id="n-re">0</span></h2>
+    <h2><span class="t">Novos anúncios de imóveis já fichados</span> <span class="n" id="n-re">0</span></h2>
     <div class="grid" id="g-re"></div>
   </section>
   <section class="sec old" id="sec-old">
-    <h2><span class="t">ALVOS ANTERIORES</span><span class="n" id="n-old">0</span></h2>
+    <h2><span class="t">Fichas anteriores</span> <span class="n" id="n-old">0</span></h2>
     <div class="grid" id="g-old"></div>
   </section>
+  </div>
 
   <footer>
     Varredura automática 3× ao dia (09h, 14h e 20h, horário de Brasília) em Zap Imóveis, Viva Real, OLX, Chaves na Mão, Loft e Arbo (dezenas de imobiliárias de Londrina) e nas imobiliárias Raul Fulgêncio, Gleba Imóveis, Santamerica, Perez, Catuaí, Inglaterra, Aurora Imobi, Casttelo, Monaco, Humaitá, Cruciol, Cube Imóveis, 88 Imóveis, X5 Imóveis e Galmo. Imóvel que saiu do ar (página do anúncio removida, ou sumiu da lista da imobiliária) some da página.<br>
     O mesmo imóvel anunciado em vários lugares aparece uma vez só; clique no card para ver todos os anúncios.<br>
-    “Novos” = detectados na última varredura. “Novo anúncio” = imóvel que o radar já conhecia e ganhou um anúncio nos últimos 3 dias (outro corretor, anúncio refeito); no card, o anúncio novo vem marcado. Dias anunciado = desde a data de publicação informada pelo portal.<br>
+    “Novos” = detectados na última varredura. “Novo anúncio” = imóvel que o inventário já tinha e ganhou um anúncio nos últimos 3 dias (outro corretor, anúncio refeito); no card, o anúncio novo vem marcado. Dias anunciado = desde a data de publicação informada pelo portal.<br>
     Terrenos: “abaixo da média” = R$/m² pelo menos 15% menor que a mediana dos terrenos do mesmo condomínio (ou do bairro, quando o condomínio tem menos de 4) vistos nos últimos 30 dias. Terreno maior costuma ter R$/m² menor.<br>
     Apartamentos: mesma regra, comparando com outros apartamentos do mesmo prédio (pelo menos 3) ou, se não houver, do bairro, de área parecida (até 1,5× maior ou menor). Abaixo da média do bairro pode ser só prédio mais antigo ou mais simples.<br>
     Centro: só compara com o mesmo prédio (o bairro mistura prédios novos e antigos).<br>
     Nova Prochet / Bela Suíça: só os prédios da lista (Palazzo di Cesare, Palazzo Veronese, Lakeside, Wave, La Torre, Torre Verona, Terrazza di Rimini, Wonder, Mayfair, Wynn, ORO, Hera, Lina, Oscar, Zahra, Lotus, Gaia e Oase); compara só com o mesmo prédio.<br>
-    Mapa: alvo cheio = endereço do anúncio ou do prédio; alvo vazado = local aproximado (rua ou bairro). Mapa © colaboradores do OpenStreetMap.
+    Mapa: alfinete vermelho = novo, verde = abaixo da média, azul = demais; cinza = local aproximado (rua ou bairro). Mapa © colaboradores do OpenStreetMap.
   </footer>
 </div>
 
@@ -367,7 +341,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 </dialog>
 
 <dialog id="vz" aria-labelledby="vz-t">
-  <div class="dlg-h"><div><b id="vz-t">VARRER AGORA</b><span>Configuração única neste aparelho</span></div>
+  <div class="dlg-h"><div><b id="vz-t">Atualizar agora</b><span>Configuração única neste aparelho</span></div>
   <button class="dlg-x" id="vz-x" aria-label="Fechar">✕</button></div>
   <div class="vz">
     Para o botão poder pedir a varredura ao GitHub, ele precisa de uma chave sua (fica guardada só neste navegador):
@@ -378,7 +352,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
     </ol>
     <input id="vz-tk" type="password" placeholder="github_pat_…" autocomplete="off" aria-label="Chave do GitHub">
     <div class="err" id="vz-err"></div>
-    <div class="row"><button type="button" class="pri" id="vz-ok">SALVAR E VARRER</button>
+    <div class="row"><button type="button" class="pri" id="vz-ok">Salvar e atualizar</button>
       <a href="https://github.com/Pedriali/radar-imoveis/actions/workflows/radar.yml" target="_blank" rel="noopener" style="align-self:center">ou rodar pelo site do GitHub</a></div>
   </div>
 </dialog>
@@ -398,20 +372,20 @@ const PORTAL = {zap:'ZAP', vivareal:'VIVA REAL', olx:'OLX', raulfulgencio:'RAUL 
 
 // Uma aba por perfil de busca (scraper/config.json → "perfis"); "dados" é o arquivo em docs/data/
 const ABAS = [
-  {id:'palhano', nome:'GLEBA PALHANO', dados:'listings.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
-   sub:'SETOR LONDRINA/PR · PALHANO · SANTA ROSA · GUANABARA · BELA SUÍÇA · LEONOR · APTO 100–200 M² · VENDA',
+  {id:'palhano', nome:'Gleba Palhano', dados:'listings.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
+   sub:'Palhano, Santa Rosa, Guanabara, Bela Suíça e Leonor · apartamentos de 100 a 200 m² à venda',
    busca:'Buscar prédio, bairro, rua…'},
-  {id:'centro', nome:'CENTRO', dados:'centro.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
-   sub:'SETOR LONDRINA/PR · CENTRO · APARTAMENTOS A PARTIR DE R$ 300 MIL · VENDA',
+  {id:'centro', nome:'Centro', dados:'centro.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
+   sub:'Centro · apartamentos a partir de R$ 300 mil à venda',
    busca:'Buscar prédio, rua…'},
-  {id:'prochet', nome:'NOVA PROCHET / BELA SUÍÇA', dados:'prochet.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
-   sub:'SETOR LONDRINA/PR · NOVA PROCHET · BELA SUÍÇA (AV. ADHEMAR P. DE BARROS) · SÓ OS PRÉDIOS DA LISTA · VENDA',
+  {id:'prochet', nome:'Nova Prochet / Bela Suíça', dados:'prochet.json', item:'apartamento', predio:'Edifício', media:'apartamentos',
+   sub:'Nova Prochet e Bela Suíça (Av. Adhemar P. de Barros) · só os prédios da lista, à venda',
    busca:'Buscar prédio…'},
-  {id:'casas', nome:'CASAS EM CONDOMÍNIO', dados:'casas.json', item:'casa', predio:'Condomínio',
-   sub:'SETOR LONDRINA/PR · ZONA SUL · CASAS EM CONDOMÍNIO FECHADO · VENDA',
+  {id:'casas', nome:'Casas em condomínio', dados:'casas.json', item:'casa', predio:'Condomínio',
+   sub:'Zona Sul · casas em condomínio fechado à venda',
    busca:'Buscar condomínio, bairro, rua…'},
-  {id:'terrenos', nome:'TERRENOS EM CONDOMÍNIO', dados:'terrenos.json', item:'terreno', predio:'Condomínio', media:'terrenos',
-   sub:'SETOR LONDRINA/PR · ZONA SUL · TERRENOS EM CONDOMÍNIO FECHADO · QUALQUER ÁREA E PREÇO · VENDA',
+  {id:'terrenos', nome:'Terrenos em condomínio', dados:'terrenos.json', item:'terreno', predio:'Condomínio', media:'terrenos',
+   sub:'Zona Sul · terrenos em condomínio fechado, qualquer área e preço, à venda',
    busca:'Buscar condomínio, bairro, rua…'},
 ];
 const CACHE = {};
@@ -440,8 +414,8 @@ function card(x, i){
     <div class="thumb">
       <div class="noimg">SEM IMAGEM</div>
       ${x.foto ? `<img src="${esc(x.foto)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
-      ${x.detectado === LAST ? '<span class="stamp">NOVO</span>' : reAnuncio(x) ? '<span class="stamp re">NOVO ANÚNCIO</span>' : ''}
-      <span class="tag age" title="Dias anunciado">⌛ ${ageTxt}</span>
+      ${x.detectado === LAST ? '<span class="stamp">NOVO</span>' : reAnuncio(x) ? '<span class="stamp re">ANÚNCIO NOVO</span>' : ''}
+      <span class="tag age" title="Dias anunciado">${ageTxt}</span>
       ${n > 1 ? `<span class="tag dup">${n} ANÚNCIOS</span>` : ''}
       ${x.tipo && ABA.tipos ? `<span class="tag tipo">${x.tipo === 'terreno' ? 'TERRENO' : 'CASA'}</span>` : ''}
     </div>
@@ -451,7 +425,7 @@ function card(x, i){
       <div class="price">${fmtBRL(x.preco)}${old}</div>
       ${alerta}
       <div class="specs">${specs}</div>
-      <div class="foot"><span>${m2}</span><span class="go">${n > 1 ? 'VER ' + n + ' ANÚNCIOS ›' : 'ABRIR ANÚNCIO ›'}</span></div>
+      <div class="foot"><span>${m2}</span><span class="go">${n > 1 ? 'Ver ' + n + ' anúncios →' : 'Abrir anúncio →'}</span></div>
       <div class="foot portais"><span class="src">${portais.map(k => PORTAL[k]||k.toUpperCase()).join(' · ')}</span></div>
     </div>
   </article>`;
@@ -508,12 +482,12 @@ function render(){
   $('#sec-new').hidden = $('#sec-old').hidden = mapa;
   $('#sec-re').hidden = mapa || !re.length;
   if (mapa) { desenharMapa(SHOWN, q); return; }
-  $('#g-new').innerHTML = nw.map((x, i) => card(x, i)).join('') || `<div class="empty">${q ? 'Nenhum alvo novo corresponde à busca.' : 'Nenhum alvo novo detectado na última varredura.'}</div>`;
+  $('#g-new').innerHTML = nw.map((x, i) => card(x, i)).join('') || `<div class="empty">${q ? 'Nenhuma ficha nova corresponde à busca.' : 'Nenhum imóvel novo na última varredura.'}</div>`;
   $('#g-re').innerHTML = re.map((x, i) => card(x, nw.length + i)).join('');
-  $('#g-old').innerHTML = od.map((x, i) => card(x, nw.length + re.length + i)).join('') || `<div class="empty">${q ? 'Nenhum alvo anterior corresponde à busca.' : 'Ainda não há alvos de varreduras anteriores.'}</div>`;
+  $('#g-old').innerHTML = od.map((x, i) => card(x, nw.length + re.length + i)).join('') || `<div class="empty">${q ? 'Nenhuma ficha anterior corresponde à busca.' : 'Ainda não há fichas de varreduras anteriores.'}</div>`;
 }
 
-// ---------- mapa: os imóveis como alvos na tela do radar ----------
+// ---------- mapa ----------
 // Cada alvo acende quando a varredura passa por ele (atraso da animação = ângulo a partir do centro).
 const T_VARRE = 6;
 let MAPA = null, CAMADA = null, MARCAS = [], VISTA = 'lista', ENQUADRADO = null;
@@ -570,8 +544,8 @@ function popup(x, i){
       <div class="ln">${specs}${x.preco && x.area ? ' · R$ ' + Math.round(x.preco / x.area).toLocaleString('pt-BR') + '/m²' : ''}</div>
       ${alertaHTML(x)}
       ${aprox && x.geo !== 'predio' ? `<div class="aprox">◌ ${aprox}</div>` : ''}
-      ${x.ficha ? `<button type="button" data-predio="${i}">VER PRÉDIO ›</button>` : ''}
-      <button type="button" data-abre="${i}"${x.ficha ? ' class="sec"' : ''}>${n > 1 ? 'VER ' + n + ' ANÚNCIOS ›' : 'ABRIR ANÚNCIO ›'}</button>
+      ${x.ficha ? `<button type="button" data-predio="${i}">Ver prédio</button>` : ''}
+      <button type="button" data-abre="${i}"${x.ficha ? ' class="sec"' : ''}>${n > 1 ? 'Ver ' + n + ' anúncios' : 'Abrir anúncio'}</button>
     </div></div>`;
 }
 
@@ -607,7 +581,7 @@ function mostrarFicha(f, x){
       ${fato('TERRENO', f.terreno && f.terreno.toLocaleString('pt-BR') + ' m²')}
     </div>
     ${f.lazer?.length ? `<div class="pr-lazer"><span>LAZER E ÁREA COMUM</span>${f.lazer.map(esc).join(' · ')}</div>` : ''}
-    ${imgs.length ? `<button type="button" class="pr-btn" id="pr-ver">VER PLANTAS E FOTOS (${imgs.length}) ▾</button><div class="galeria" id="pr-gal" hidden></div>` : ''}
+    ${imgs.length ? `<button type="button" class="pr-btn" id="pr-ver">Ver plantas e fotos (${imgs.length})</button><div class="galeria" id="pr-gal" hidden></div>` : ''}
     ${f.texto ? `<details class="pr-txt"><summary>Texto completo da ficha</summary><pre>${esc(f.texto)}</pre></details>` : ''}
     <div class="pr-cred">${f.origem === 'construtora'
       ? `Ficha e imagens: <a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">site da construtora ↗</a>`
@@ -615,7 +589,7 @@ function mostrarFicha(f, x){
   const ver = $('#pr-ver');
   if (ver) ver.onclick = () => {
     const g = $('#pr-gal'), abrir = g.hidden;
-    g.hidden = !abrir; ver.textContent = `${abrir ? 'ESCONDER' : 'VER'} PLANTAS E FOTOS (${imgs.length}) ${abrir ? '▴' : '▾'}`;
+    g.hidden = !abrir; ver.textContent = `${abrir ? 'Esconder' : 'Ver'} plantas e fotos (${imgs.length})`;
     if (abrir && !g.innerHTML) galeria(g, imgs);
   };
 }
@@ -642,7 +616,7 @@ function galeria(g, imgs){
 
 function unidadesHTML(x){
   const us = DATA.imoveis.filter(y => y.ficha === x.ficha).sort((a, b) => (a.preco || 9e12) - (b.preco || 9e12));
-  return `<h3>NO RADAR AGORA · ${us.length} ${us.length === 1 ? ABA.item.toUpperCase() : 'IMÓVEIS'}</h3>` + (us.map(y => {
+  return `<h3>NO INVENTÁRIO AGORA · ${us.length} ${us.length === 1 ? ABA.item.toUpperCase() : 'IMÓVEIS'}</h3>` + (us.map(y => {
     const old = y.preco_anterior && y.preco && y.preco_anterior > y.preco ? `<small>${fmtBRL(y.preco_anterior)}</small>` : '';
     const ets = [y.detectado === LAST ? '<span class="et">NOVO</span>' : '', reAnuncio(y) ? '<span class="et re">NOVO ANÚNCIO</span>' : '',
                  ABA.media && y.abaixo && !y.media?.suspeito ? `<span class="et abx">▼ ${-y.media.pct}%</span>` : ''].join('');
@@ -650,7 +624,7 @@ function unidadesHTML(x){
     return `<div class="uni"><div class="top"><span class="pz">${fmtBRL(y.preco)}${old}</span><span>${ets}</span></div>
       <div class="sp">${y.area ?? '–'} m² · ${y.quartos ?? '–'} qts · ${y.vagas ?? '–'} vagas${y.preco && y.area ? ' · R$ ' + Math.round(y.preco / y.area).toLocaleString('pt-BR') + '/m²' : ''}</div>
       <ul>${fontes.map(f => `<li><a href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${f.novo && reAnuncio(y) ? '<b>NOVO</b> ' : ''}${PORTAL[f.portal] || f.portal.toUpperCase()} · <em>${fmtBRL(f.preco)}</em> ↗</a></li>`).join('')}</ul></div>`;
-  }).join('') || '<div class="pr-vazio">Nenhum imóvel deste prédio no radar agora.</div>');
+  }).join('') || '<div class="pr-vazio">Nenhum imóvel deste prédio no inventário agora.</div>');
 }
 
 function desenharMapa(lista, q){
@@ -716,7 +690,7 @@ function telemetry(){
       ? `<span class="st-off" title="O site bloqueia buscas automáticas"><i class="lamp off"></i>${PORTAL[k]||k}: BLOQUEADO</span>`
       : `<span class="st-bad"><i class="lamp bad"></i>${PORTAL[k]||k}: FALHOU</span>`).join('');
   const total = DATA.imoveis.length;
-  $('#tele').innerHTML = `<span>ÚLTIMA VARREDURA <b>${fmtDT(r.em)}</b></span><span>PRÓXIMA <b>${fmtDT(nextRun())}</b></span><span>ALVOS <b>${total}</b></span>${st}`;
+  $('#tele').innerHTML = `<span>última varredura <b>${fmtDT(r.em)}</b></span><span>próxima <b>${fmtDT(nextRun())}</b></span><span>fichas <b>${total}</b></span>${st}`;
 }
 
 // data/pagina/: só o que a página usa (o estado completo do scraper fica em data/)
@@ -753,7 +727,7 @@ const GH = 'https://api.github.com/repos/Pedriali/radar-imoveis/actions/workflow
 const tk = { get(){ try { return localStorage.getItem('radar-gh') || ''; } catch { return ''; } },
              set(v){ try { v ? localStorage.setItem('radar-gh', v) : localStorage.removeItem('radar-gh'); } catch {} } };
 let VZ_DESDE = null, VZ_T = null;
-function vzBotao(txt){ const b = $('#varrer'); b.disabled = !!txt; b.textContent = txt || 'VARRER AGORA'; }
+function vzBotao(txt){ const b = $('#varrer'); b.disabled = !!txt; b.textContent = txt || 'Atualizar agora'; }
 function vzAgendar(ms){ clearTimeout(VZ_T); VZ_T = setTimeout(vzStatus, ms); }
 async function vzStatus(){
   // execuções da Action (API pública; com a chave salva o limite sobe de 60 para 5000 consultas/hora).
@@ -770,7 +744,7 @@ async function vzStatus(){
                               && new Date(x.created_at) >= desde);
   if (ativo) {
     VZ_DESDE = VZ_DESDE || ativo.created_at;
-    vzBotao('VARRENDO… ' + Math.max(0, Math.round((Date.now() - new Date(ativo.created_at)) / 60e3)) + ' MIN');
+    vzBotao('Atualizando… ' + Math.max(0, Math.round((Date.now() - new Date(ativo.created_at)) / 60e3)) + ' min');
     return vzAgendar(60e3);
   }
   if (!VZ_DESDE) return vzBotao('');
@@ -782,7 +756,7 @@ async function vzStatus(){
   }
   VZ_DESDE = null;
   if (fim.conclusion !== 'success') { vzBotao(''); return alertaVz('A varredura terminou com erro no GitHub (' + fim.conclusion + ').'); }
-  vzBotao('PUBLICANDO…');
+  vzBotao('Publicando…');
   vzPublicado();
 }
 async function vzPublicado(tentativas = 0){
@@ -796,14 +770,14 @@ async function vzPublicado(tentativas = 0){
 async function vzDisparar(chave){
   const r = await fetch(GH + '/dispatches', {method: 'POST', headers: {Accept: 'application/vnd.github+json',
     Authorization: 'Bearer ' + chave, 'X-GitHub-Api-Version': '2022-11-28'}, body: JSON.stringify({ref: 'main'})});
-  if (r.status === 204) { VZ_DESDE = new Date().toISOString(); vzBotao('VARRENDO… 0 MIN'); vzAgendar(30e3); return ''; }
+  if (r.status === 204) { VZ_DESDE = new Date().toISOString(); vzBotao('Atualizando… 0 min'); vzAgendar(30e3); return ''; }
   if (r.status === 401 || r.status === 403 || r.status === 404) return 'Chave recusada pelo GitHub (confira o repositório e a permissão Actions: Read and write).';
   return 'O GitHub não aceitou o pedido agora (' + r.status + '). Tente de novo em instantes.';
 }
 $('#varrer').addEventListener('click', async () => {
   const chave = tk.get();
   if (!chave) { $('#vz-err').textContent = ''; $('#vz').showModal(); return; }
-  vzBotao('PEDINDO…');
+  vzBotao('Pedindo…');
   const err = await vzDisparar(chave).catch(() => 'Sem conexão com o GitHub.');
   if (err) { vzBotao(''); if (err.startsWith('Chave')) { tk.set(''); $('#vz-err').textContent = err; $('#vz').showModal(); } else alertaVz(err); }
 });
