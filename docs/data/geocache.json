@@ -461,7 +461,7 @@
 ],
 "local:belamanha": [
 -23.353689,
--51.18161
+-51.181607
 ],
 "local:bellovillagio": [
 -23.347353,
@@ -514,6 +514,10 @@
 "local:centro|alagoas|1110": [
 -23.31769,
 -51.163503
+],
+"local:centro|alagoas|1284": [
+-23.317594,
+-51.164535
 ],
 "local:centro|alagoas|1674": [
 -23.317297,
@@ -736,8 +740,8 @@
 -51.16684
 ],
 "local:centro|belo horizonte|804": [
--23.312109,
--51.16672
+-23.31172,
+-51.166816
 ],
 "local:centro|belo horizonte|840": [
 -23.311694,
@@ -924,8 +928,8 @@
 -51.158633
 ],
 "local:centro|cinzia": [
--23.315151,
--51.16138
+-23.311762,
+-51.161324
 ],
 "local:centro|classic": [
 -23.315118,
@@ -992,8 +996,8 @@
 -51.166396
 ],
 "local:centro|costadocaribe": [
--23.314597,
--51.167333
+-23.3145,
+-51.16733
 ],
 "local:centro|costadouro": [
 -23.314246,
@@ -1624,8 +1628,8 @@
 -51.161567
 ],
 "local:centro|montblanc": [
--23.316422,
--51.152422
+-23.316435,
+-51.15925
 ],
 "local:centro|montecarlo": [
 -23.313788,
@@ -2136,8 +2140,8 @@
 -51.16418
 ],
 "local:centro|reginaizabel": [
--23.313404,
--51.156956
+-23.313514,
+-51.15694
 ],
 "local:centro|reno": [
 -23.30972,
@@ -2896,8 +2900,8 @@
 -51.244311
 ],
 "local:estanciabomtempo": [
--23.365626,
--51.214289
+-23.365401,
+-51.220073
 ],
 "local:estanciacabral": [
 -23.365931,
@@ -3139,6 +3143,10 @@
 -23.330277,
 -51.17874
 ],
+"local:palhano|anitamafaldi": [
+-23.333,
+-51.178
+],
 "local:palhano|anitamafaltti": [
 -23.333738,
 -51.178884
@@ -3256,12 +3264,12 @@
 -51.174734
 ],
 "local:palhano|champselysees": [
--23.32921,
--51.180712
-],
-"local:palhano|champselyseesresidence": [
 -23.329151,
 -51.180564
+],
+"local:palhano|champselyseesresidence": [
+-23.32921,
+-51.180712
 ],
 "local:palhano|chelsea": [
 -23.333073,
@@ -3821,7 +3829,7 @@
 ],
 "local:palhano|vertresidence": [
 -23.32894,
--51.182819
+-51.182805
 ],
 "local:palhano|villasolare": [
 -23.332467,
@@ -4253,7 +4261,7 @@
 ],
 "local:sunlake": [
 -23.365295,
--51.206541
+-51.206547
 ],
 "local:sunlakeexcelentelocalizacao": [
 -23.366573,
@@ -4509,6 +4517,7 @@
 "predio:copenhague conforto": null,
 "predio:coral gables": null,
 "predio:costa d ouro apartamento": null,
+"predio:costa do cari": null,
 "predio:d. joao vi": null,
 "predio:daunak": null,
 "predio:david pansolin": null,
