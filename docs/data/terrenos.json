@@ -1,76 +1,6 @@
 {
  "runs": [
   {
-   "em": "2026-11-27T23:40:18Z",
-   "novos": 2,
-   "portais": {
-    "santamerica": "bloqueado",
-    "raulfulgencio": "ok",
-    "gleba": "ok",
-    "chavesnamao": "ok",
-    "casttelo": "ok",
-    "aurora": "ok",
-    "zap": "falhou",
-    "vivareal": "falhou",
-    "catuai": "ok",
-    "cube": "ok",
-    "loft": "ok",
-    "galmo": "ok",
-    "x5": "ok",
-    "humaita": "ok",
-    "cruciol": "ok",
-    "perez": "ok",
-    "monaco": "ok",
-    "arbo": "ok",
-    "88imoveis": "ok",
-    "inglaterra": "ok",
-    "olx": "falhou"
-   },
-   "inicial": false,
-   "fora_da_zona": {
-    "Centro": 45,
-    "Esperança": 34,
-    "Olímpico": 23,
-    "Gleba Palhano": 23,
-    "Gleba Fazenda Palhano": 22,
-    "Jardim Olímpico": 21,
-    "Condomínio Villa Noah": 19,
-    "Maanaim": 17,
-    "Gleba Esperança": 16,
-    "Colúmbia": 16,
-    "Colinas": 14,
-    "Califórnia": 13,
-    "Jardim Tókio": 11,
-    "Parque Leblon": 10,
-    "Jardim Morumbi": 9,
-    "Portal de Versalhes 1": 9,
-    "Indústrias Leves": 9,
-    "Bandeirantes": 9,
-    "Jardim Nova Londrina": 9,
-    "Cidade Industrial 1": 9,
-    "Jardim Agari": 8,
-    "Columbia": 8,
-    "Jardim Pacaembu": 7,
-    "Conjunto Vivi Xavier": 7,
-    "Guanabara": 7,
-    "Jardim Tropical": 7,
-    "Jardim Maracanã": 7,
-    "Parque Universidade": 6,
-    "Residencial José B Almeida": 6,
-    "Jardim Neman Sahyun": 6,
-    "Abussafe": 6,
-    "Helena": 6,
-    "Leonor": 6,
-    "Distrito Maravilha": 6,
-    "Jardim Vale Verde": 5,
-    "Jardim Imagawa": 5,
-    "Condomínio Vale do Arvoredo": 5,
-    "Aurora": 5,
-    "Nossa Senhora de Lourdes": 5,
-    "Ouro Branco": 5
-   }
-  },
-  {
    "em": "2026-11-28T16:56:54Z",
    "novos": 0,
    "portais": {
@@ -4198,6 +4128,76 @@
     "Guanabara": 7,
     "Jardim Maracanã": 7,
     "Limoeiro": 7
+   }
+  },
+  {
+   "em": "2026-12-18T19:00:19Z",
+   "novos": 0,
+   "portais": {
+    "santamerica": "bloqueado",
+    "raulfulgencio": "ok",
+    "gleba": "ok",
+    "chavesnamao": "ok",
+    "aurora": "ok",
+    "casttelo": "ok",
+    "zap": "parcial",
+    "vivareal": "falhou",
+    "cube": "ok",
+    "catuai": "ok",
+    "loft": "ok",
+    "galmo": "ok",
+    "x5": "ok",
+    "humaita": "ok",
+    "perez": "ok",
+    "monaco": "ok",
+    "cruciol": "ok",
+    "arbo": "ok",
+    "88imoveis": "ok",
+    "inglaterra": "ok",
+    "olx": "parcial"
+   },
+   "inicial": false,
+   "fora_da_zona": {
+    "Centro": 39,
+    "Esperança": 33,
+    "Gleba Palhano": 25,
+    "Gleba Fazenda Palhano": 24,
+    "Olímpico": 24,
+    "Jardim Olímpico": 19,
+    "Condomínio Villa Noah": 19,
+    "Maanaim": 17,
+    "Gleba Esperança": 16,
+    "Colúmbia": 14,
+    "Colinas": 14,
+    "Condomínio Royal Golf Residence": 13,
+    "Jardim Morumbi": 12,
+    "Califórnia": 11,
+    "Indústrias Leves": 9,
+    "Bandeirantes": 9,
+    "Jardim Nova Londrina": 9,
+    "Cidade Industrial 1": 9,
+    "Portal de Versalhes 1": 8,
+    "Jardim Tókio": 8,
+    "Parque Leblon": 8,
+    "Jardim Agari": 8,
+    "Conjunto Habitacional Alexandre Urbanas": 7,
+    "Guanabara": 7,
+    "Jardim Maracanã": 7,
+    "Columbia": 7,
+    "Conjunto Vivi Xavier": 6,
+    "Jardim Tropical": 6,
+    "Parque Universidade": 6,
+    "Residencial José B Almeida": 6,
+    "Abussafe": 6,
+    "Jardim Neman Sahyun": 6,
+    "Helena": 6,
+    "Jardim Pacaembu": 6,
+    "Distrito Maravilha": 6,
+    "Condomínio Vale do Arvoredo": 5,
+    "Aurora": 5,
+    "Nikko": 5,
+    "Vila Brasil": 5,
+    "Leonor": 5
    }
   }
  ],
@@ -30158,7 +30158,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.360326,
    "lon": -51.196517,
    "preco_anterior": 4545000
@@ -30231,7 +30231,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30255,7 +30255,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.34666,
    "lon": -51.21162
   },
@@ -30279,7 +30279,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.34855,
    "lon": -51.18652
   },
@@ -30327,7 +30327,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.347075,
    "lon": -51.212776
   },
@@ -30351,7 +30351,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "rf22851": {
    "id": "rf22851",
@@ -30373,7 +30373,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.35544,
    "lon": -51.18819
   },
@@ -30445,7 +30445,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.359838,
    "lon": -51.209464
   },
@@ -30469,7 +30469,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.355351,
    "lon": -51.18812
   },
@@ -30517,7 +30517,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30588,7 +30588,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "rf19401": {
    "id": "rf19401",
@@ -30610,7 +30610,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30658,7 +30658,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30682,7 +30682,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30730,7 +30730,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.355351,
    "lon": -51.18812
   },
@@ -30800,7 +30800,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.372553,
    "lon": -51.181225
   },
@@ -30824,7 +30824,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.34938,
    "lon": -51.20712
   },
@@ -30848,7 +30848,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -30921,7 +30921,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -31083,7 +31083,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "rf22398": {
    "id": "rf22398",
@@ -31105,7 +31105,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -31129,7 +31129,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -31153,7 +31153,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.347075,
    "lon": -51.212776
   },
@@ -31177,7 +31177,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "rf20060": {
    "id": "rf20060",
@@ -31199,7 +31199,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.347075,
    "lon": -51.212776
   },
@@ -31223,7 +31223,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0409-GLI": {
    "id": "giTE0409-GLI",
@@ -31245,7 +31245,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0410-GLI": {
    "id": "giTE0410-GLI",
@@ -31267,7 +31267,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0373-GLI": {
    "id": "giTE0373-GLI",
@@ -31289,7 +31289,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 847000
   },
   "giTE0381-GLI": {
@@ -31312,7 +31312,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0411-GLI": {
    "id": "giTE0411-GLI",
@@ -31334,7 +31334,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0413-GLI": {
    "id": "giTE0413-GLI",
@@ -31356,7 +31356,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 700000
   },
   "giTE0403-GLI": {
@@ -31629,7 +31629,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.369614,
    "lon": -51.228707
   },
@@ -31653,7 +31653,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.368583,
    "lon": -51.228311
   },
@@ -31677,7 +31677,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.368623,
    "lon": -51.228344
   },
@@ -31701,7 +31701,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.337892,
    "lon": -51.175431
   },
@@ -31725,7 +31725,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.361033,
    "lon": -51.182432
   },
@@ -31797,7 +31797,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.346991,
    "lon": -51.212322
   },
@@ -31845,7 +31845,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.360072,
    "lon": -51.196444
   },
@@ -31869,7 +31869,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC287662": {
    "id": "ctTC287662",
@@ -31891,7 +31891,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC187286": {
    "id": "ctTC187286",
@@ -31913,7 +31913,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC287666": {
    "id": "ctTC287666",
@@ -31935,7 +31935,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC194660": {
    "id": "ctTC194660",
@@ -31957,7 +31957,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC310610": {
    "id": "ctTC310610",
@@ -31979,7 +31979,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ct694897": {
    "id": "ct694897",
@@ -32001,7 +32001,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ct708661": {
    "id": "ct708661",
@@ -32023,7 +32023,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTC287657": {
    "id": "ctTC287657",
@@ -32045,7 +32045,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "ctTE287660": {
    "id": "ctTE287660",
@@ -32067,7 +32067,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0973-INIC": {
    "id": "inTE0973-INIC",
@@ -32111,7 +32111,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1309-INIC": {
    "id": "inTE1309-INIC",
@@ -32199,7 +32199,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1640-INIC": {
    "id": "inTE1640-INIC",
@@ -32221,7 +32221,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1782-INIC": {
    "id": "inTE1782-INIC",
@@ -32243,7 +32243,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0892-INIC": {
    "id": "inTE0892-INIC",
@@ -32265,7 +32265,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1807-INIC": {
    "id": "inTE1807-INIC",
@@ -32287,7 +32287,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1417-INIC": {
    "id": "inTE1417-INIC",
@@ -32375,7 +32375,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1829-INIC": {
    "id": "inTE1829-INIC",
@@ -32441,7 +32441,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 1015331
   },
   "inTE0976-INIC": {
@@ -32486,7 +32486,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1788-INIC": {
    "id": "inTE1788-INIC",
@@ -32508,7 +32508,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1348-INIC": {
    "id": "inTE1348-INIC",
@@ -32530,7 +32530,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0967-INIC": {
    "id": "inTE0967-INIC",
@@ -32574,7 +32574,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1635-INIC": {
    "id": "inTE1635-INIC",
@@ -32596,7 +32596,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0977-INIC": {
    "id": "inTE0977-INIC",
@@ -32640,7 +32640,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1145-INIC": {
    "id": "inTE1145-INIC",
@@ -32662,7 +32662,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1799-INIC": {
    "id": "inTE1799-INIC",
@@ -32794,7 +32794,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1403-INIC": {
    "id": "inTE1403-INIC",
@@ -32816,7 +32816,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1045-INIC": {
    "id": "inTE1045-INIC",
@@ -32838,7 +32838,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1633-INIC": {
    "id": "inTE1633-INIC",
@@ -32860,7 +32860,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1581-INIC": {
    "id": "inTE1581-INIC",
@@ -32882,7 +32882,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1814-INIC": {
    "id": "inTE1814-INIC",
@@ -32904,7 +32904,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1315-INIC": {
    "id": "inTE1315-INIC",
@@ -32926,7 +32926,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1368-INIC": {
    "id": "inTE1368-INIC",
@@ -32970,7 +32970,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1091-INIC": {
    "id": "inTE1091-INIC",
@@ -32992,7 +32992,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1641-INIC": {
    "id": "inTE1641-INIC",
@@ -33014,7 +33014,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1748-INIC": {
    "id": "inTE1748-INIC",
@@ -33036,7 +33036,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 2890000
   },
   "inTE1615-INIC": {
@@ -33455,7 +33455,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0811-INIC": {
    "id": "inTE0811-INIC",
@@ -33543,7 +33543,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1595-INIC": {
    "id": "inTE1595-INIC",
@@ -33587,7 +33587,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE0975-INIC": {
    "id": "inTE0975-INIC",
@@ -33675,7 +33675,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1365-INIC": {
    "id": "inTE1365-INIC",
@@ -33697,7 +33697,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1596-INIC": {
    "id": "inTE1596-INIC",
@@ -33785,7 +33785,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1815-INIC": {
    "id": "inTE1815-INIC",
@@ -33807,7 +33807,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1259-INIC": {
    "id": "inTE1259-INIC",
@@ -33829,7 +33829,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-13T19:04:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "o1534229022": {
    "id": "o1534229022",
@@ -33958,7 +33958,7 @@
    "origem": "raulfulgencio",
    "visivel": false,
    "detectado": "2026-10-14T17:04:45Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.36622,
    "lon": -51.20012
   },
@@ -40598,7 +40598,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 4545000,
    "condominio": "Euro Royal",
    "det": true
@@ -40621,7 +40621,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville",
    "det": true
   },
@@ -40663,7 +40663,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Sun Lake",
    "det": true
   },
@@ -40685,7 +40685,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Sun Lake",
    "det": true
   },
@@ -40707,7 +40707,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Parque das Artes",
    "det": true
   },
@@ -40729,7 +40729,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Sun Lake",
    "det": true
   },
@@ -40773,7 +40773,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "auTE1716-AURO": {
    "id": "auTE1716-AURO",
@@ -40793,7 +40793,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 1400000,
    "condominio": "Alphaville 2",
    "det": true
@@ -40816,7 +40816,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Parque das Artes",
    "det": true
   },
@@ -40838,7 +40838,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Sun Lake",
    "det": true
   },
@@ -40860,7 +40860,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -40882,7 +40882,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Parque das Artes",
    "det": true
   },
@@ -40924,7 +40924,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -40946,7 +40946,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -40988,7 +40988,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Maison Jardin",
    "det": true
   },
@@ -41010,7 +41010,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41032,7 +41032,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41056,7 +41056,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 1190000
   },
   "auTE1703-AURO": {
@@ -41097,7 +41097,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Parque das Artes",
    "det": true
   },
@@ -41119,7 +41119,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41141,7 +41141,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41163,7 +41163,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41185,7 +41185,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville 2",
    "det": true
   },
@@ -41207,7 +41207,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41229,7 +41229,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41251,7 +41251,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41273,7 +41273,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41295,7 +41295,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41317,7 +41317,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41339,7 +41339,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41361,7 +41361,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41383,7 +41383,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Artesano",
    "det": true
   },
@@ -41505,7 +41505,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Royal Forest",
    "det": true
   },
@@ -41527,7 +41527,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.34701,
    "lon": -51.212803,
    "condominio": "Royal Forest",
@@ -41571,7 +41571,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "lat": -23.34701,
    "lon": -51.212803,
    "condominio": "Royal Forest",
@@ -41717,7 +41717,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 490000,
    "condominio": "Royal Forest",
    "det": true
@@ -41800,7 +41800,7 @@
    "origem": "aurora",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Tamboré",
    "det": true
   },
@@ -41922,7 +41922,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Malie",
    "det": true
   },
@@ -41944,7 +41944,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "The Line",
    "det": true
   },
@@ -41966,7 +41966,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Royal Tennis",
    "det": true
   },
@@ -42031,7 +42031,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Estância Santa Paula",
    "det": true
   },
@@ -42053,7 +42053,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Royal Forest",
    "det": true
   },
@@ -42197,7 +42197,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Royal Tennis",
    "det": true
   },
@@ -42219,7 +42219,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Royal Forest",
    "det": true
   },
@@ -42241,7 +42241,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Estância Cabral",
    "det": true
   },
@@ -42263,7 +42263,7 @@
    "origem": "monaco",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Terras de Canaã",
    "det": true
   },
@@ -42309,7 +42309,7 @@
    "origem": "cube",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cbCI170": {
    "id": "cbCI170",
@@ -42331,7 +42331,7 @@
    "origem": "cube",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cbCI153": {
    "id": "cbCI153",
@@ -42375,7 +42375,7 @@
    "origem": "cube",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cbCI69": {
    "id": "cbCI69",
@@ -42397,7 +42397,7 @@
    "origem": "cube",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cbCI70": {
    "id": "cbCI70",
@@ -42419,7 +42419,7 @@
    "origem": "cube",
    "visivel": false,
    "detectado": "2026-10-21T01:14:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cbCI6": {
    "id": "cbCI6",
@@ -42532,7 +42532,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-10-21T17:04:53Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Estância Bom Tempo",
    "det": true
   },
@@ -42628,7 +42628,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-22T17:14:51Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "rf23415": {
    "id": "rf23415",
@@ -42650,7 +42650,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-10-22T17:14:51Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "o1546682943": {
    "id": "o1546682943",
@@ -43027,7 +43027,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-23T17:09:38Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48047178": {
    "id": "cm48047178",
@@ -43049,7 +43049,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-23T17:09:38Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": ""
   },
   "csTE0319-CBEX": {
@@ -43072,7 +43072,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-10-23T17:45:31Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Condomínio Tucanos",
    "det": true
   },
@@ -43096,7 +43096,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-10-23T17:45:31Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Recanto do Salto",
    "det": true
   },
@@ -43120,7 +43120,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-10-23T17:45:31Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Recanto do Salto",
    "det": true
   },
@@ -43144,7 +43144,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-10-23T17:45:31Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Recanto do Salto",
    "det": true
   },
@@ -43168,7 +43168,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-10-23T23:02:58Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2919075635": {
    "id": "g2919075635",
@@ -43272,7 +43272,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-24T12:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48076266": {
    "id": "cm48076266",
@@ -43370,7 +43370,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-27T12:00:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2919611050": {
    "id": "g2919611050",
@@ -43444,7 +43444,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-28T12:00:14Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2919844694": {
    "id": "g2919844694",
@@ -43700,7 +43700,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-29T17:05:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0426-GLI": {
    "id": "giTE0426-GLI",
@@ -43722,7 +43722,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-10-29T17:05:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2920004358": {
    "id": "g2920004358",
@@ -43872,7 +43872,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-30T12:00:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "auTE1407-AURO": {
    "id": "auTE1407-AURO",
@@ -43896,7 +43896,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-10-30T17:04:52Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48382839": {
    "id": "cm48382839",
@@ -43921,7 +43921,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-10-31T17:10:32Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 1000000
   },
   "g2919759438": {
@@ -44120,7 +44120,7 @@
    "origem": "catuai",
    "visivel": true,
    "detectado": "2026-11-06T17:16:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48571296": {
    "id": "cm48571296",
@@ -44143,7 +44143,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-06T17:16:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48564300": {
    "id": "cm48564300",
@@ -44166,7 +44166,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-06T17:16:09Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48595502": {
    "id": "cm48595502",
@@ -44191,7 +44191,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-07T02:55:22Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48505663": {
    "id": "cm48505663",
@@ -44214,7 +44214,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-07T02:55:22Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2921365036": {
    "id": "g2921365036",
@@ -44361,7 +44361,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-07T16:53:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2921779540": {
    "id": "g2921779540",
@@ -44462,7 +44462,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-10T12:00:15Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48283671": {
    "id": "cm48283671",
@@ -44579,7 +44579,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-11-10T17:03:06Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville 2",
    "det": true
   },
@@ -44678,7 +44678,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-12T12:00:26Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "giTE0428-GLI": {
    "id": "giTE0428-GLI",
@@ -44700,7 +44700,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-12T23:11:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1855-INIC": {
    "id": "inTE1855-INIC",
@@ -44722,7 +44722,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-12T23:11:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2922370937": {
    "id": "g2922370937",
@@ -44876,7 +44876,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-13T23:00:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48863443": {
    "id": "cm48863443",
@@ -44901,7 +44901,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-13T23:00:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2922601842": {
    "id": "g2922601842",
@@ -44976,7 +44976,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-16T23:05:31Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "auTE1814-AURO": {
    "id": "auTE1814-AURO",
@@ -45000,7 +45000,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-16T23:05:31Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48836357": {
    "id": "cm48836357",
@@ -45023,7 +45023,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-17T12:00:22Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "mnTE1267-MONA": {
    "id": "mnTE1267-MONA",
@@ -45045,7 +45045,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-11-17T20:04:32Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville",
    "det": true
   },
@@ -45069,7 +45069,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-11-17T20:04:32Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville",
    "det": true
   },
@@ -45093,7 +45093,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-11-17T20:04:32Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Alphaville",
    "det": true
   },
@@ -48969,7 +48969,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-11T17:14:03Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Sun Lake",
    "det": true
   },
@@ -49247,7 +49247,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0081-HUMO": {
    "id": "huTE0081-HUMO",
@@ -49271,7 +49271,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0065-HUMO": {
    "id": "huTE0065-HUMO",
@@ -49295,7 +49295,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0169-HUMO": {
    "id": "huTE0169-HUMO",
@@ -49319,7 +49319,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0137-HUMO": {
    "id": "huTE0137-HUMO",
@@ -49343,7 +49343,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0159-HUMO": {
    "id": "huTE0159-HUMO",
@@ -49367,7 +49367,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0109-HUMO": {
    "id": "huTE0109-HUMO",
@@ -49391,7 +49391,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "huTE0076-HUMO": {
    "id": "huTE0076-HUMO",
@@ -49415,7 +49415,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "crTE0791-CRUC": {
    "id": "crTE0791-CRUC",
@@ -49439,7 +49439,7 @@
    "origem": "cruciol",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "crTE0790-CRUC": {
    "id": "crTE0790-CRUC",
@@ -49463,7 +49463,7 @@
    "origem": "cruciol",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "crTE0395-CRUC": {
    "id": "crTE0395-CRUC",
@@ -49487,7 +49487,7 @@
    "origem": "cruciol",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "crTE0680-CRUC": {
    "id": "crTE0680-CRUC",
@@ -49511,7 +49511,7 @@
    "origem": "cruciol",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0074_MITRAL": {
    "id": "arTE0074_MITRAL",
@@ -49534,7 +49534,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-07-23T16:00:19Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1500_GEUMIN": {
    "id": "arTE1500_GEUMIN",
@@ -49559,7 +49559,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-19T14:47:43Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0256_GPRDO": {
    "id": "arTE0256_GPRDO",
@@ -49584,7 +49584,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-27T18:40:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0027_NIL": {
    "id": "arTE0027_NIL",
@@ -49607,7 +49607,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-02T19:07:04Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0001_EPSEG": {
    "id": "arTE0001_EPSEG",
@@ -49630,7 +49630,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2022-09-19T18:28:57Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0042_GEUMIN": {
    "id": "arTE0042_GEUMIN",
@@ -49655,7 +49655,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:10:45Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1527_LDNCRE": {
    "id": "arTE1527_LDNCRE",
@@ -49680,7 +49680,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-07-22T14:48:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0635_CRV": {
    "id": "arTE0635_CRV",
@@ -49705,7 +49705,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-12T18:55:01Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0557_HMN": {
    "id": "arTE0557_HMN",
@@ -49730,7 +49730,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-22T13:54:23Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0214_ZBM": {
    "id": "arTE0214_ZBM",
@@ -49755,7 +49755,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-06T16:02:20Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0010_LUKI": {
    "id": "arTE0010_LUKI",
@@ -49780,7 +49780,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-10-10T18:01:18Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0044_MITRAL": {
    "id": "arTE0044_MITRAL",
@@ -49803,7 +49803,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-03-09T13:51:29Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1514_GEUMIN": {
    "id": "arTE1514_GEUMIN",
@@ -49828,7 +49828,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-22T15:18:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0572_HMN": {
    "id": "arTE0572_HMN",
@@ -49853,7 +49853,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-18T18:31:28Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0473_HMN": {
    "id": "arTE0473_HMN",
@@ -49878,7 +49878,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-01-22T19:55:49Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0059_HMN": {
    "id": "arTE0059_HMN",
@@ -49903,7 +49903,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:15:44Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1104_GEUMIN": {
    "id": "arTE1104_GEUMIN",
@@ -49928,7 +49928,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:46:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0023_HMN": {
    "id": "arTE0023_HMN",
@@ -49953,7 +49953,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:14:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0255_CRV": {
    "id": "arTE0255_CRV",
@@ -49978,7 +49978,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T13:53:58Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0970_GEUMIN": {
    "id": "arTE0970_GEUMIN",
@@ -50003,7 +50003,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:42:18Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0046_NANDES": {
    "id": "arTE0046_NANDES",
@@ -50028,7 +50028,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-22T14:43:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1644_GEUMIN": {
    "id": "arTE1644_GEUMIN",
@@ -50053,7 +50053,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-27T18:26:20Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0489_HMN": {
    "id": "arTE0489_HMN",
@@ -50078,7 +50078,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-05-07T13:00:14Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1580_GEUMIN": {
    "id": "arTE1580_GEUMIN",
@@ -50103,7 +50103,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-05T17:41:14Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0195_ZBM": {
    "id": "arTE0195_ZBM",
@@ -50128,7 +50128,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-18T18:19:58Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1452_GEUMIN": {
    "id": "arTE1452_GEUMIN",
@@ -50153,7 +50153,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-28T20:20:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0055_CRV": {
    "id": "arTE0055_CRV",
@@ -50178,7 +50178,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T13:20:19Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1651_LDNCRE": {
    "id": "arTE1651_LDNCRE",
@@ -50203,7 +50203,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-16T13:35:11Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1118_GEUMIN": {
    "id": "arTE1118_GEUMIN",
@@ -50228,7 +50228,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:46:58Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0529_HMN": {
    "id": "arTE0529_HMN",
@@ -50253,7 +50253,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-09-23T13:04:38Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0019_VERT": {
    "id": "arTE0019_VERT",
@@ -50278,7 +50278,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-20T16:51:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0081_HMN": {
    "id": "arTE0081_HMN",
@@ -50303,7 +50303,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:16:24Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0512_HMN": {
    "id": "arTE0512_HMN",
@@ -50328,7 +50328,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-30T14:55:53Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0003_VERT": {
    "id": "arTE0003_VERT",
@@ -50353,7 +50353,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-01T19:05:54Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0485_HMN": {
    "id": "arTE0485_HMN",
@@ -50376,7 +50376,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-04-02T12:10:25Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 996860
   },
   "arTE0571_HMN": {
@@ -50402,7 +50402,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-20T17:26:59Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0177_GEUMIN": {
    "id": "arTE0177_GEUMIN",
@@ -50425,7 +50425,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:15:06Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0125_HMN": {
    "id": "arTE0125_HMN",
@@ -50450,7 +50450,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:17:42Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1651_GEUMIN": {
    "id": "arTE1651_GEUMIN",
@@ -50475,7 +50475,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-04T18:36:40Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0014_LUKI": {
    "id": "arTE0014_LUKI",
@@ -50500,7 +50500,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-25T17:36:18Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1578_GEUMIN": {
    "id": "arTE1578_GEUMIN",
@@ -50525,7 +50525,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-04T17:25:53Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0253_GPRDO": {
    "id": "arTE0253_GPRDO",
@@ -50550,7 +50550,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-11-27T14:45:51Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0585_HMN": {
    "id": "arTE0585_HMN",
@@ -50575,7 +50575,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-25T16:24:34Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1520_GEUMIN": {
    "id": "arTE1520_GEUMIN",
@@ -50600,7 +50600,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T20:23:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1119_GEUMIN": {
    "id": "arTE1119_GEUMIN",
@@ -50625,7 +50625,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:47:00Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0788_GEUMIN": {
    "id": "arTE0788_GEUMIN",
@@ -50648,7 +50648,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:35:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1327_GEUMIN": {
    "id": "arTE1327_GEUMIN",
@@ -50673,7 +50673,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-27T16:00:57Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0567_HMN": {
    "id": "arTE0567_HMN",
@@ -50698,7 +50698,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-05T12:08:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0469_HMN": {
    "id": "arTE0469_HMN",
@@ -50721,7 +50721,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-12-06T18:22:07Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 1161310
   },
   "arTE1574_LDNCRE": {
@@ -50745,7 +50745,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-19T14:59:45Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1517_GEUMIN": {
    "id": "arTE1517_GEUMIN",
@@ -50770,7 +50770,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-19T18:35:56Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0028_CARL": {
    "id": "arTE0028_CARL",
@@ -50820,7 +50820,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:43:56Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0446_HMN": {
    "id": "arTE0446_HMN",
@@ -50845,7 +50845,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-04-09T17:50:20Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1635_GEUMIN": {
    "id": "arTE1635_GEUMIN",
@@ -50870,7 +50870,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-04T17:58:29Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0603_CRV": {
    "id": "arTE0603_CRV",
@@ -50895,7 +50895,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T15:22:04Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1608_GEUMIN": {
    "id": "arTE1608_GEUMIN",
@@ -50920,7 +50920,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-15T20:51:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1614_GEUMIN": {
    "id": "arTE1614_GEUMIN",
@@ -50945,7 +50945,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-07-02T19:11:08Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0599_HMN": {
    "id": "arTE0599_HMN",
@@ -50955,7 +50955,7 @@
    "bairro": "Esperança",
    "foto": "https://static.arboimoveis.com.br/TE0599_HMN/b645e06c-e47d-4b2c-a54f-4f6129c2f1e51787337494837.jpg",
    "area": 1350,
-   "preco": 1300000,
+   "preco": 929000,
    "quartos": null,
    "banheiros": null,
    "vagas": 0,
@@ -50970,7 +50970,8 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-21T18:37:03Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z",
+   "preco_anterior": 1300000
   },
   "arTE0044_CRV": {
    "id": "arTE0044_CRV",
@@ -50995,7 +50996,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T13:17:25Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0564_CRV": {
    "id": "arTE0564_CRV",
@@ -51018,7 +51019,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T14:58:31Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0588_LDNCRE": {
    "id": "arTE0588_LDNCRE",
@@ -51043,7 +51044,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-04-19T14:29:24Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0012_VERT": {
    "id": "arTE0012_VERT",
@@ -51068,7 +51069,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-08T13:08:56Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0213_GEUMIN": {
    "id": "arTE0213_GEUMIN",
@@ -51093,7 +51094,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:16:29Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1525_GEUMIN": {
    "id": "arTE1525_GEUMIN",
@@ -51116,7 +51117,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-04T19:15:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1110_GEUMIN": {
    "id": "arTE1110_GEUMIN",
@@ -51141,7 +51142,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:46:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0451_HMN": {
    "id": "arTE0451_HMN",
@@ -51166,7 +51167,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-07-15T14:49:03Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1603_GEUMIN": {
    "id": "arTE1603_GEUMIN",
@@ -51191,7 +51192,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-05T12:53:31Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0380_LDNCRE": {
    "id": "arTE0380_LDNCRE",
@@ -51216,7 +51217,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-04-19T14:23:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1061_GEUMIN": {
    "id": "arTE1061_GEUMIN",
@@ -51241,7 +51242,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:44:58Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0516_HMN": {
    "id": "arTE0516_HMN",
@@ -51266,7 +51267,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-13T14:14:12Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1385_GEUMIN": {
    "id": "arTE1385_GEUMIN",
@@ -51291,7 +51292,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-06-09T18:57:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0498_HMN": {
    "id": "arTE0498_HMN",
@@ -51316,7 +51317,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-06-05T18:11:19Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0222_CRV": {
    "id": "arTE0222_CRV",
@@ -51341,7 +51342,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T13:45:42Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0022_GOLDPR": {
    "id": "arTE0022_GOLDPR",
@@ -51366,7 +51367,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-10-25T12:00:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0486_HMN": {
    "id": "arTE0486_HMN",
@@ -51414,7 +51415,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T13:44:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0518_HMN": {
    "id": "arTE0518_HMN",
@@ -51439,7 +51440,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-19T13:44:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0015_VERT": {
    "id": "arTE0015_VERT",
@@ -51464,7 +51465,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-06T14:28:17Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0024_VERT": {
    "id": "arTE0024_VERT",
@@ -51489,7 +51490,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-13T01:31:05Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1647_GEUMIN": {
    "id": "arTE1647_GEUMIN",
@@ -51514,7 +51515,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-28T20:40:17Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1634_GEUMIN": {
    "id": "arTE1634_GEUMIN",
@@ -51539,7 +51540,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-03T14:58:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1431_GEUMIN": {
    "id": "arTE1431_GEUMIN",
@@ -51564,7 +51565,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-05T20:15:23Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1111_GEUMIN": {
    "id": "arTE1111_GEUMIN",
@@ -51589,7 +51590,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:46:47Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0452_HMN": {
    "id": "arTE0452_HMN",
@@ -51614,7 +51615,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-07-15T14:57:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0513_HMN": {
    "id": "arTE0513_HMN",
@@ -51639,7 +51640,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-06T19:30:46Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1648_GEUMIN": {
    "id": "arTE1648_GEUMIN",
@@ -51664,7 +51665,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-28T20:48:11Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0779_GEUMIN": {
    "id": "arTE0779_GEUMIN",
@@ -51689,7 +51690,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:35:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0002_NIL": {
    "id": "arTE0002_NIL",
@@ -51712,7 +51713,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-21T13:38:00Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1654_LDNCRE": {
    "id": "arTE1654_LDNCRE",
@@ -51735,7 +51736,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-26T14:28:10Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0561_CRV": {
    "id": "arTE0561_CRV",
@@ -51760,7 +51761,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T14:56:25Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0581_HMN": {
    "id": "arTE0581_HMN",
@@ -51785,7 +51786,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-20T13:54:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0445_HMN": {
    "id": "arTE0445_HMN",
@@ -51810,7 +51811,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-04-09T17:50:18Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "preco_anterior": 2600000
   },
   "arTE0580_HMN": {
@@ -51836,7 +51837,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-20T13:51:56Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0576_HMN": {
    "id": "arTE0576_HMN",
@@ -51861,7 +51862,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-17T13:33:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0020_NANDES": {
    "id": "arTE0020_NANDES",
@@ -51886,7 +51887,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-09-25T14:11:26Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1558_GEUMIN": {
    "id": "arTE1558_GEUMIN",
@@ -51911,7 +51912,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-11T20:09:37Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1566_GEUMIN": {
    "id": "arTE1566_GEUMIN",
@@ -51961,7 +51962,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-20T18:31:01Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0577_HMN": {
    "id": "arTE0577_HMN",
@@ -51986,7 +51987,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-17T13:50:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1504_GEUMIN": {
    "id": "arTE1504_GEUMIN",
@@ -52011,7 +52012,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-03T14:47:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1328_GEUMIN": {
    "id": "arTE1328_GEUMIN",
@@ -52036,7 +52037,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-31T19:50:01Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0579_HMN": {
    "id": "arTE0579_HMN",
@@ -52061,7 +52062,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-20T13:49:10Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0578_HMN": {
    "id": "arTE0578_HMN",
@@ -52086,7 +52087,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-20T12:07:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1325_GEUMIN": {
    "id": "arTE1325_GEUMIN",
@@ -52111,7 +52112,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-25T17:07:49Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1211_GEUMIN": {
    "id": "arTE1211_GEUMIN",
@@ -52136,7 +52137,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:49:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE1592_GEUMIN": {
    "id": "arTE1592_GEUMIN",
@@ -52161,7 +52162,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-27T11:50:25Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0559_HMN": {
    "id": "arTE0559_HMN",
@@ -52186,7 +52187,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-03T18:37:23Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0166_GEUMIN": {
    "id": "arTE0166_GEUMIN",
@@ -52209,7 +52210,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:14:47Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0583_HMN": {
    "id": "arTE0583_HMN",
@@ -52234,7 +52235,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-28T11:52:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0127_MITRAL": {
    "id": "arTE0127_MITRAL",
@@ -52259,7 +52260,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-12-13T17:20:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0850_GEUMIN": {
    "id": "arTE0850_GEUMIN",
@@ -52284,7 +52285,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:37:48Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0501_HMN": {
    "id": "arTE0501_HMN",
@@ -52309,7 +52310,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-06-17T17:55:20Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0260_GEUMIN": {
    "id": "arTE0260_GEUMIN",
@@ -52334,7 +52335,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T21:17:49Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0173_ZBM": {
    "id": "arTE0173_ZBM",
@@ -52359,7 +52360,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-01-20T17:40:17Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "arTE0225_OOIMOB": {
    "id": "arTE0225_OOIMOB",
@@ -52384,7 +52385,7 @@
    "origem": "88imoveis",
    "visivel": true,
    "detectado": "2026-11-05T14:12:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923291638": {
    "id": "g2923291638",
@@ -52408,7 +52409,7 @@
    "condominio": "Royal Tennis",
    "visivel": true,
    "detectado": "2026-11-18T12:00:26Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923287158": {
    "id": "g2923287158",
@@ -52460,7 +52461,7 @@
    "condominio": "Estância Bom Tempo",
    "visivel": true,
    "detectado": "2026-11-18T12:00:26Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm41136957": {
    "id": "cm41136957",
@@ -52533,7 +52534,7 @@
    "condominio": "Autoral Harmonia",
    "visivel": true,
    "detectado": "2026-11-18T23:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923365382": {
    "id": "g2923365382",
@@ -52559,7 +52560,7 @@
    "condominio": "Autoral Harmonia",
    "visivel": true,
    "detectado": "2026-11-18T23:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923363653": {
    "id": "g2923363653",
@@ -52585,7 +52586,7 @@
    "condominio": "Autoral Harmonia",
    "visivel": true,
    "detectado": "2026-11-18T23:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923460856": {
    "id": "g2923460856",
@@ -52611,7 +52612,7 @@
    "condominio": "Maison Jardin",
    "visivel": true,
    "detectado": "2026-11-19T12:00:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2897420192": {
    "id": "g2897420192",
@@ -52723,7 +52724,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-19T12:00:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49027392": {
    "id": "cm49027392",
@@ -52747,7 +52748,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-19T12:00:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49027393": {
    "id": "cm49027393",
@@ -52771,7 +52772,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-19T12:00:39Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2923615747": {
    "id": "g2923615747",
@@ -52822,7 +52823,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-20T12:27:16Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm33996697": {
    "id": "cm33996697",
@@ -52870,7 +52871,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-21T02:31:04Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2924070446": {
    "id": "g2924070446",
@@ -52920,7 +52921,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-24T17:00:25Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1863-INIC": {
    "id": "inTE1863-INIC",
@@ -52966,7 +52967,7 @@
    "origem": "arbo",
    "visivel": false,
    "detectado": "2026-11-24T23:22:55Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2924222873": {
    "id": "g2924222873",
@@ -52990,7 +52991,7 @@
    "condominio": "Maanaim",
    "visivel": true,
    "detectado": "2026-11-25T12:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48657327": {
    "id": "cm48657327",
@@ -53014,7 +53015,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-25T12:00:32Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm45955518": {
    "id": "cm45955518",
@@ -53058,7 +53059,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-25T17:00:21Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49199826": {
    "id": "cm49199826",
@@ -53084,7 +53085,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-25T23:02:36Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2924456194": {
    "id": "g2924456194",
@@ -53108,7 +53109,7 @@
    "condominio": "Recanto do Salto",
    "visivel": true,
    "detectado": "2026-11-26T12:00:36Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2924410082": {
    "id": "g2924410082",
@@ -53158,7 +53159,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-26T12:00:36Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm45004113": {
    "id": "cm45004113",
@@ -53204,7 +53205,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-26T23:38:19Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49167096": {
    "id": "cm49167096",
@@ -53228,7 +53229,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-26T23:38:19Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49269234": {
    "id": "cm49269234",
@@ -53252,7 +53253,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-27T12:00:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49262850": {
    "id": "cm49262850",
@@ -53276,7 +53277,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-27T12:00:27Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm31483602": {
    "id": "cm31483602",
@@ -53371,7 +53372,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-27T17:31:41Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1870-INIC": {
    "id": "inTE1870-INIC",
@@ -53418,7 +53419,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-27T23:40:18Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2924774031": {
    "id": "g2924774031",
@@ -53492,7 +53493,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-11-30T23:08:48Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "auTE1820-AURO": {
    "id": "auTE1820-AURO",
@@ -53516,7 +53517,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-30T23:08:48Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925199399": {
    "id": "g2925199399",
@@ -53540,7 +53541,7 @@
    "condominio": "Parque das Artes",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925199302": {
    "id": "g2925199302",
@@ -53564,7 +53565,7 @@
    "condominio": "Parque das Artes",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925198808": {
    "id": "g2925198808",
@@ -53588,7 +53589,7 @@
    "condominio": "Parque das Artes",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925197204": {
    "id": "g2925197204",
@@ -53612,7 +53613,7 @@
    "condominio": "Parque das Artes",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925189098": {
    "id": "g2925189098",
@@ -53636,7 +53637,7 @@
    "condominio": "Recanto do Salto",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925188512": {
    "id": "g2925188512",
@@ -53660,7 +53661,7 @@
    "condominio": "Recanto do Salto",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925186964": {
    "id": "g2925186964",
@@ -53684,7 +53685,7 @@
    "condominio": "Recanto do Salto",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925174217": {
    "id": "g2925174217",
@@ -53708,7 +53709,7 @@
    "condominio": "Alphaville",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925174216": {
    "id": "g2925174216",
@@ -53732,7 +53733,7 @@
    "condominio": "Malie",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925174215": {
    "id": "g2925174215",
@@ -53756,7 +53757,7 @@
    "condominio": "Malie",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49375394": {
    "id": "cm49375394",
@@ -53780,7 +53781,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm32390209": {
    "id": "cm32390209",
@@ -53830,7 +53831,7 @@
    "condominio": "Royal Forest",
    "visivel": true,
    "detectado": "2026-12-03T12:00:31Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925558160": {
    "id": "g2925558160",
@@ -53930,7 +53931,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2925687109": {
    "id": "g2925687109",
@@ -53982,7 +53983,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-04T12:48:42Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "inTE1715-INIC": {
    "id": "inTE1715-INIC",
@@ -54005,7 +54006,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-05T12:02:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48874612": {
    "id": "cm48874612",
@@ -54031,7 +54032,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-05T12:02:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48874611": {
    "id": "cm48874611",
@@ -54057,7 +54058,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-05T12:02:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm48610230": {
    "id": "cm48610230",
@@ -54083,7 +54084,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-05T12:02:02Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm40686895": {
    "id": "cm40686895",
@@ -54129,7 +54130,7 @@
    "origem": "chavesnamao",
    "visivel": false,
    "detectado": "2026-12-09T12:00:34Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2926841736": {
    "id": "g2926841736",
@@ -54179,7 +54180,7 @@
    "condominio": "Royal Forest",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2922996572": {
    "id": "g2922996572",
@@ -54227,7 +54228,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm30986379": {
    "id": "cm30986379",
@@ -54647,7 +54648,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777997": {
    "id": "cm49777997",
@@ -54671,7 +54672,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777996": {
    "id": "cm49777996",
@@ -54695,7 +54696,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777994": {
    "id": "cm49777994",
@@ -54719,7 +54720,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777990": {
    "id": "cm49777990",
@@ -54743,7 +54744,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777980": {
    "id": "cm49777980",
@@ -54767,7 +54768,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777962": {
    "id": "cm49777962",
@@ -54791,7 +54792,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777924": {
    "id": "cm49777924",
@@ -54815,7 +54816,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777877": {
    "id": "cm49777877",
@@ -54839,7 +54840,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777876": {
    "id": "cm49777876",
@@ -54863,7 +54864,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777819": {
    "id": "cm49777819",
@@ -54887,7 +54888,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777821": {
    "id": "cm49777821",
@@ -54911,7 +54912,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777802": {
    "id": "cm49777802",
@@ -54935,7 +54936,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777801": {
    "id": "cm49777801",
@@ -54959,7 +54960,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777675": {
    "id": "cm49777675",
@@ -54983,7 +54984,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777676": {
    "id": "cm49777676",
@@ -55007,7 +55008,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777618": {
    "id": "cm49777618",
@@ -55031,7 +55032,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777597": {
    "id": "cm49777597",
@@ -55055,7 +55056,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777590": {
    "id": "cm49777590",
@@ -55079,7 +55080,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777586": {
    "id": "cm49777586",
@@ -55103,7 +55104,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777566": {
    "id": "cm49777566",
@@ -55293,7 +55294,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T23:11:33Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "cm49777752": {
    "id": "cm49777752",
@@ -55317,7 +55318,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-12T23:11:33Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2927360504": {
    "id": "g2927360504",
@@ -55369,7 +55370,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-15T12:00:25Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2927624918": {
    "id": "g2927624918",
@@ -55489,7 +55490,7 @@
    "origem": "chavesnamao",
    "visivel": false,
    "detectado": "2026-12-16T12:00:34Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2927722414": {
    "id": "g2927722414",
@@ -55514,7 +55515,7 @@
    "publicado": "2026-12-16T20:29:06Z",
    "visivel": true,
    "detectado": "2026-12-16T23:23:38Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Malie"
   },
   "g2927721442": {
@@ -55541,7 +55542,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-16T23:23:38Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2927719793": {
    "id": "g2927719793",
@@ -55593,7 +55594,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-16T23:23:38Z",
-   "visto": "2026-12-18T12:00:30Z"
+   "visto": "2026-12-18T19:00:19Z"
   },
   "g2927716878": {
    "id": "g2927716878",
@@ -55618,7 +55619,7 @@
    "publicado": "2026-12-16T20:29:03Z",
    "visivel": true,
    "detectado": "2026-12-16T23:23:38Z",
-   "visto": "2026-12-18T12:00:30Z",
+   "visto": "2026-12-18T19:00:19Z",
    "condominio": "Koa"
   },
   "cm29550751": {
@@ -55674,13 +55675,11 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -16,
-    "suspeito": false
+    "n": 16,
+    "pct": -14
    },
-   "abaixo": true,
    "lat": -23.354846,
    "lon": -51.208872,
    "geo": "predio"
@@ -55729,10 +55728,10 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -6
+    "n": 16,
+    "pct": -3
    },
    "lat": -23.354846,
    "lon": -51.208872,
@@ -55813,9 +55812,9 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
+    "n": 16,
     "pct": 5
    }
   },
@@ -56575,10 +56574,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
-    "pct": 1
+    "pct": 2
    }
   },
   {
@@ -56676,10 +56675,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
-    "pct": 48
+    "pct": 49
    }
   },
   {
@@ -56862,10 +56861,10 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -9
+    "n": 16,
+    "pct": -7
    }
   },
   {
@@ -57476,13 +57475,11 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -16,
-    "suspeito": false
-   },
-   "abaixo": true
+    "n": 16,
+    "pct": -14
+   }
   },
   {
    "id": "arTE0166_GEUMIN",
@@ -58046,7 +58043,7 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
     "pct": 36
@@ -58672,9 +58669,9 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
+    "n": 16,
     "pct": 7
    }
   },
@@ -59266,9 +59263,9 @@
     }
    ],
    "media": {
-    "ref_m2": 2412,
+    "ref_m2": 2409,
     "base": "bairro Esperanca",
-    "n": 87,
+    "n": 88,
     "pct": 11
    }
   },
@@ -60919,9 +60916,9 @@
     }
    ],
    "media": {
-    "ref_m2": 2411,
+    "ref_m2": 2407,
     "base": "bairro Esperanca",
-    "n": 90,
+    "n": 91,
     "pct": -3
    }
   },
@@ -61285,10 +61282,10 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -5
+    "n": 16,
+    "pct": -3
    }
   },
   {
@@ -62881,8 +62878,8 @@
    "bairro": "Esperança",
    "foto": "https://static.arboimoveis.com.br/TE0599_HMN/b645e06c-e47d-4b2c-a54f-4f6129c2f1e51787337494837.jpg",
    "area": 1350,
-   "preco": 1300000,
-   "preco_anterior": null,
+   "preco": 929000,
+   "preco_anterior": 1300000,
    "quartos": null,
    "banheiros": null,
    "vagas": null,
@@ -62892,30 +62889,21 @@
    "geo": "exato",
    "publicado": "2026-08-21T18:37:03Z",
    "detectado": "2026-08-21T18:37:03Z",
-   "anuncio_novo": "2026-10-20T17:02:09Z",
    "fontes": [
     {
      "portal": "arbo",
      "url": "https://www.humanimoveis.com/imovel/terreno/venda/londrina/pr/esperanca/TE0599_HMN",
-     "preco": 1300000,
-     "area": 1350,
-     "area_anunciada": null,
-     "novo": null
-    },
-    {
-     "portal": "olx",
-     "url": "https://pr.olx.com.br/regiao-de-londrina/terrenos/terras-de-canaa-r-1-300-000-terreno-a-venda-1350m-londrina-pr-1529629626",
-     "preco": 1300000,
+     "preco": 929000,
      "area": 1350,
      "area_anunciada": null,
      "novo": null
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 702,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": 41
+    "n": 16,
+    "pct": -2
    }
   },
   {
@@ -63803,7 +63791,7 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
     "pct": 5
@@ -64795,7 +64783,7 @@
     }
    ],
    "media": {
-    "ref_m2": 2664,
+    "ref_m2": 2662,
     "base": "bairro Esperanca",
     "n": 110,
     "pct": -17,
@@ -64863,7 +64851,7 @@
     "ref_m2": 2438,
     "base": "Euro Royal",
     "n": 42,
-    "pct": 30
+    "pct": 31
    }
   },
   {
@@ -65542,10 +65530,10 @@
     }
    ],
    "media": {
-    "ref_m2": 1112,
+    "ref_m2": 1126,
     "base": "Estância Bom Tempo",
     "n": 15,
-    "pct": 5
+    "pct": 4
    },
    "lat": -23.365932,
    "lon": -51.22147,
@@ -66051,10 +66039,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
-    "pct": 41
+    "pct": 42
    }
   },
   {
@@ -66452,13 +66440,11 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -16,
-    "suspeito": false
-   },
-   "abaixo": true
+    "n": 16,
+    "pct": -14
+   }
   },
   {
    "id": "cm48382839",
@@ -67702,7 +67688,7 @@
     "ref_m2": 2478,
     "base": "Artesano",
     "n": 37,
-    "pct": -1
+    "pct": -2
    }
   },
   {
@@ -68524,9 +68510,9 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
+    "n": 16,
     "pct": 46
    }
   },
@@ -70049,7 +70035,7 @@
     "ref_m2": 1019,
     "base": "Estância Bom Tempo",
     "n": 22,
-    "pct": 9
+    "pct": 11
    },
    "lat": -23.365932,
    "lon": -51.22147,
@@ -70540,10 +70526,10 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": 16
+    "n": 16,
+    "pct": 15
    },
    "lat": -23.354846,
    "lon": -51.208872,
@@ -70628,7 +70614,7 @@
     }
    ],
    "media": {
-    "ref_m2": 1112,
+    "ref_m2": 1126,
     "base": "bairro Recanto Do Salto",
     "n": 27,
     "pct": -47,
@@ -71829,7 +71815,7 @@
     }
    ],
    "media": {
-    "ref_m2": 1147,
+    "ref_m2": 1152,
     "base": "Estância Bom Tempo",
     "n": 12,
     "pct": 9
@@ -72365,7 +72351,7 @@
     "ref_m2": 2769,
     "base": "Sun Lake",
     "n": 25,
-    "pct": -13
+    "pct": -14
    },
    "lat": -23.365295,
    "lon": -51.206554,
@@ -73331,10 +73317,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
-    "pct": 32
+    "pct": 33
    }
   },
   {
@@ -73616,7 +73602,7 @@
     "ref_m2": 2772,
     "base": "Sun Lake",
     "n": 24,
-    "pct": 0
+    "pct": -1
    },
    "lat": -23.365295,
    "lon": -51.206554,
@@ -74324,10 +74310,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2764,
+    "ref_m2": 2732,
     "base": "Sun Lake",
     "n": 25,
-    "pct": 37
+    "pct": 38
    }
   },
   {
@@ -74830,7 +74816,7 @@
     "ref_m2": 2478,
     "base": "Artesano",
     "n": 37,
-    "pct": -12
+    "pct": -11
    }
   },
   {
@@ -75121,10 +75107,10 @@
     }
    ],
    "media": {
-    "ref_m2": 2764,
+    "ref_m2": 2732,
     "base": "Sun Lake",
     "n": 25,
-    "pct": 45
+    "pct": 46
    }
   },
   {
@@ -75165,7 +75151,7 @@
     }
    ],
    "media": {
-    "ref_m2": 2766,
+    "ref_m2": 2750,
     "base": "Sun Lake",
     "n": 24,
     "pct": 36
@@ -76601,9 +76587,9 @@
     }
    ],
    "media": {
-    "ref_m2": 680,
+    "ref_m2": 681,
     "base": "bairro Esperanca",
-    "n": 53,
+    "n": 54,
     "pct": 100
    },
    "lat": -23.365851,
@@ -76909,10 +76895,46 @@
     "ref_m2": 2816,
     "base": "Royal Forest",
     "n": 37,
-    "pct": -22,
+    "pct": -23,
     "suspeito": false
    },
    "abaixo": true
+  },
+  {
+   "id": "o1529629626",
+   "tipo": "terreno",
+   "predio": "Terras De Canaã",
+   "endereco": null,
+   "bairro": "Esperança",
+   "foto": "https://img.olx.com.br/images/84/841661214200254.jpg",
+   "area": 1350,
+   "preco": 1300000,
+   "preco_anterior": null,
+   "quartos": null,
+   "banheiros": null,
+   "vagas": null,
+   "titulo": "TERRAS DE CANAÃ - R$ 1.300.000, Terreno à venda, 1350m², Londrina/PR",
+   "publicado": "2026-10-20T14:01:58Z",
+   "detectado": "2026-10-20T17:02:09Z",
+   "fontes": [
+    {
+     "portal": "olx",
+     "url": "https://pr.olx.com.br/regiao-de-londrina/terrenos/terras-de-canaa-r-1-300-000-terreno-a-venda-1350m-londrina-pr-1529629626",
+     "preco": 1300000,
+     "area": 1350,
+     "area_anunciada": null,
+     "novo": null
+    }
+   ],
+   "media": {
+    "ref_m2": 686,
+    "base": "Terras de Canaã",
+    "n": 16,
+    "pct": 40
+   },
+   "lat": -23.354846,
+   "lon": -51.208872,
+   "geo": "predio"
   },
   {
    "id": "cm47816756",
@@ -77105,7 +77127,7 @@
     }
    ],
    "media": {
-    "ref_m2": 1147,
+    "ref_m2": 1152,
     "base": "Estância Bom Tempo",
     "n": 12,
     "pct": 5
@@ -77298,10 +77320,10 @@
     }
    ],
    "media": {
-    "ref_m2": 1147,
+    "ref_m2": 1152,
     "base": "Estância Bom Tempo",
     "n": 12,
-    "pct": 5
+    "pct": 4
    },
    "lat": -23.365932,
    "lon": -51.22147,
@@ -79019,10 +79041,10 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": 7
+    "n": 16,
+    "pct": 6
    },
    "lat": -23.354846,
    "lon": -51.208872,
@@ -79127,10 +79149,10 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -17,
+    "n": 16,
+    "pct": -15,
     "suspeito": false
    },
    "abaixo": true,
@@ -79483,10 +79505,10 @@
     }
    ],
    "media": {
-    "ref_m2": 720,
+    "ref_m2": 704,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": -33,
+    "n": 16,
+    "pct": -32,
     "suspeito": false
    },
    "abaixo": true,
@@ -79920,10 +79942,10 @@
     }
    ],
    "media": {
-    "ref_m2": 685,
+    "ref_m2": 686,
     "base": "Terras de Canaã",
-    "n": 15,
-    "pct": 29
+    "n": 16,
+    "pct": 28
    }
   },
   {
@@ -80780,25 +80802,25 @@
    }
   }
  ],
- "atualizado": "2026-12-18T12:00:30Z",
+ "atualizado": "2026-12-18T19:00:19Z",
  "completo_em": {
-  "raulfulgencio": "2026-12-18T12:00:30Z",
-  "gleba": "2026-12-18T12:00:30Z",
+  "raulfulgencio": "2026-12-18T19:00:19Z",
+  "gleba": "2026-12-18T19:00:19Z",
   "santamerica": "2026-11-19T12:00:39Z",
-  "perez": "2026-12-18T12:00:30Z",
-  "catuai": "2026-12-18T12:00:30Z",
-  "inglaterra": "2026-12-18T12:00:30Z",
-  "cube": "2026-12-18T12:00:30Z",
-  "humaita": "2026-12-18T12:00:30Z",
-  "cruciol": "2026-12-18T12:00:30Z",
-  "arbo": "2026-12-18T12:00:30Z",
-  "88imoveis": "2026-12-18T12:00:30Z",
-  "loft": "2026-12-18T12:00:30Z",
-  "galmo": "2026-12-18T12:00:30Z",
-  "aurora": "2026-12-18T12:00:30Z",
-  "casttelo": "2026-12-18T12:00:30Z",
-  "monaco": "2026-12-18T12:00:30Z",
-  "x5": "2026-12-18T12:00:30Z"
+  "perez": "2026-12-18T19:00:19Z",
+  "catuai": "2026-12-18T19:00:19Z",
+  "inglaterra": "2026-12-18T19:00:19Z",
+  "cube": "2026-12-18T19:00:19Z",
+  "humaita": "2026-12-18T19:00:19Z",
+  "cruciol": "2026-12-18T19:00:19Z",
+  "arbo": "2026-12-18T19:00:19Z",
+  "88imoveis": "2026-12-18T19:00:19Z",
+  "loft": "2026-12-18T19:00:19Z",
+  "galmo": "2026-12-18T19:00:19Z",
+  "aurora": "2026-12-18T19:00:19Z",
+  "casttelo": "2026-12-18T19:00:19Z",
+  "monaco": "2026-12-18T19:00:19Z",
+  "x5": "2026-12-18T19:00:19Z"
  },
  "areas_predio": {},
  "completa_portais": {
