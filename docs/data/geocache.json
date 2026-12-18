@@ -481,7 +481,7 @@
 ],
 "local:catuaiparqueresidence": [
 -23.350197,
--51.181777
+-51.181767
 ],
 "local:centro|01": [
 -23.314584,
@@ -532,8 +532,8 @@
 -51.159795
 ],
 "local:centro|alaska": [
--23.314448,
--51.161594
+-23.312109,
+-51.16672
 ],
 "local:centro|albatroz": [
 -23.305541,
@@ -1591,6 +1591,10 @@
 -23.318843,
 -51.152433
 ],
+"local:centro|maximusse": [
+-23.31886,
+-51.152612
+],
 "local:centro|mediterranee": [
 -23.321484,
 -51.161595
@@ -1744,8 +1748,8 @@
 -51.16164
 ],
 "local:centro|olga": [
--23.314263,
--51.15621
+-23.314366,
+-51.157438
 ],
 "local:centro|omanhattanresidence": [
 -23.309788,
@@ -2133,7 +2137,7 @@
 ],
 "local:centro|pugesi": [
 -23.316699,
--51.156137
+-51.156195
 ],
 "local:centro|pugesimatogrosso": [
 -23.316436,
@@ -2472,8 +2476,8 @@
 -51.156195
 ],
 "local:centro|soho": [
--23.312144,
--51.169265
+-23.311409,
+-51.169303
 ],
 "local:centro|sohoparanagua": [
 -23.310845,
@@ -3332,10 +3336,14 @@
 -51.176042
 ],
 "local:palhano|elegance": [
--23.331011,
+-23.331126,
 -51.182417
 ],
 "local:palhano|elegancemobiliado": [
+-23.33137,
+-51.182312
+],
+"local:palhano|eleganceresidence": [
 -23.33137,
 -51.182312
 ],
@@ -3556,8 +3564,8 @@
 -51.18077
 ],
 "local:palhano|londonvillage": [
--23.333858,
--51.181372
+-23.334303,
+-51.181257
 ],
 "local:palhano|lumiere": [
 -23.329723,
@@ -3660,15 +3668,15 @@
 -51.185575
 ],
 "local:palhano|oxford": [
--23.334749,
--51.181142
+-23.333,
+-51.181
 ],
 "local:palhano|oxfordovillage": [
 -23.333858,
 -51.181372
 ],
 "local:palhano|oxfordvillage": [
--23.33389,
+-23.333874,
 -51.18123
 ],
 "local:palhano|parcguell": [
@@ -3736,8 +3744,8 @@
 -51.179589
 ],
 "local:palhano|sonnetoresidenziale": [
--23.32935,
--51.17944
+-23.329178,
+-51.179737
 ],
 "local:palhano|sunflowers": [
 -23.332041,
@@ -4017,7 +4025,7 @@
 ],
 "local:royalpark": [
 -23.34938,
--51.206905
+-51.20712
 ],
 "local:royalparkreseresort": [
 -23.34938,
