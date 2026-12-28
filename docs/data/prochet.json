@@ -1,34 +1,6 @@
 {
  "runs": [
   {
-   "em": "2026-12-07T23:13:36Z",
-   "novos": 1,
-   "portais": {
-    "santamerica": "bloqueado",
-    "chavesnamao": "ok",
-    "raulfulgencio": "ok",
-    "perez": "ok",
-    "zap": "ok",
-    "vivareal": "ok",
-    "casttelo": "ok",
-    "catuai": "ok",
-    "monaco": "ok",
-    "aurora": "ok",
-    "cube": "ok",
-    "olx": "ok",
-    "humaita": "ok",
-    "cruciol": "ok",
-    "loft": "ok",
-    "galmo": "ok",
-    "arbo": "ok",
-    "x5": "ok",
-    "88imoveis": "ok",
-    "inglaterra": "ok",
-    "gleba": "ok"
-   },
-   "inicial": false
-  },
-  {
    "em": "2026-12-08T12:09:39Z",
    "novos": 0,
    "portais": {
@@ -1679,6 +1651,34 @@
     "inglaterra": "ok"
    },
    "inicial": false
+  },
+  {
+   "em": "2026-12-27T23:52:27Z",
+   "novos": 0,
+   "portais": {
+    "santamerica": "bloqueado",
+    "chavesnamao": "ok",
+    "raulfulgencio": "ok",
+    "catuai": "ok",
+    "monaco": "ok",
+    "perez": "ok",
+    "casttelo": "ok",
+    "aurora": "ok",
+    "humaita": "ok",
+    "loft": "falhou",
+    "galmo": "ok",
+    "cruciol": "ok",
+    "zap": "parcial",
+    "vivareal": "parcial",
+    "gleba": "ok",
+    "x5": "ok",
+    "cube": "ok",
+    "arbo": "ok",
+    "88imoveis": "ok",
+    "olx": "parcial",
+    "inglaterra": "ok"
+   },
+   "inicial": false
   }
  ],
  "listings": {
@@ -2048,7 +2048,7 @@
    "condominio": "Gaia",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2919542392": {
    "id": "g2919542392",
@@ -2100,7 +2100,7 @@
    "condominio": "Oscar",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2919090279": {
    "id": "g2919090279",
@@ -3706,7 +3706,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "g2895861784": {
@@ -3732,7 +3732,7 @@
    "publicado": "2026-06-29T22:34:02Z",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2895861686": {
@@ -3758,7 +3758,7 @@
    "publicado": "2026-06-29T22:34:02Z",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2895860515": {
@@ -3784,7 +3784,7 @@
    "publicado": "2026-06-29T22:34:02Z",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2895860305": {
@@ -3810,7 +3810,7 @@
    "publicado": "2026-06-29T22:34:02Z",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2895245118": {
@@ -3916,7 +3916,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "g2892126579": {
@@ -3990,7 +3990,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2892120963": {
    "id": "g2892120963",
@@ -4273,7 +4273,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1464000
   },
   "g2884641281": {
@@ -4838,7 +4838,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "g2873683078": {
@@ -4866,7 +4866,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1448000
   },
   "g2866534956": {
@@ -4894,7 +4894,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1233000
   },
   "g2865739072": {
@@ -5101,7 +5101,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2853569015": {
    "id": "g2853569015",
@@ -5255,7 +5255,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2845272928": {
@@ -5283,7 +5283,7 @@
    "contexto": true,
    "visivel": false,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "retirado": "2026-12-04T23:33:31Z",
    "preco_anterior": 1448000
   },
@@ -5312,7 +5312,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2841145718": {
    "id": "g2841145718",
@@ -5730,7 +5730,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2783271731": {
    "id": "g2783271731",
@@ -5783,7 +5783,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2775927724": {
@@ -5809,7 +5809,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2771216841": {
@@ -5890,7 +5890,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1735000,
    "area_anunciada": 151
   },
@@ -9584,7 +9584,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "o1483422922": {
@@ -9609,7 +9609,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "o1510632333": {
@@ -9660,7 +9660,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "o1469969655": {
@@ -9685,7 +9685,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "o1375096136": {
@@ -9711,7 +9711,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1420035609": {
    "id": "o1420035609",
@@ -11572,7 +11572,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf8130": {
    "id": "rf8130",
@@ -11618,7 +11618,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf20958": {
    "id": "rf20958",
@@ -11642,7 +11642,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf21917": {
    "id": "rf21917",
@@ -11664,7 +11664,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf18136": {
    "id": "rf18136",
@@ -11710,7 +11710,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf20482": {
    "id": "rf20482",
@@ -11734,7 +11734,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf18251": {
    "id": "rf18251",
@@ -11758,7 +11758,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf19710": {
    "id": "rf19710",
@@ -11782,7 +11782,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf11844": {
    "id": "rf11844",
@@ -11804,7 +11804,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf19231": {
    "id": "rf19231",
@@ -11828,7 +11828,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf20325": {
    "id": "rf20325",
@@ -11852,7 +11852,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf19300": {
    "id": "rf19300",
@@ -11876,7 +11876,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf19301": {
    "id": "rf19301",
@@ -11900,7 +11900,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf20802": {
    "id": "rf20802",
@@ -11922,7 +11922,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf4552": {
    "id": "rf4552",
@@ -11944,7 +11944,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf21586": {
    "id": "rf21586",
@@ -11990,7 +11990,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf21854": {
    "id": "rf21854",
@@ -12014,7 +12014,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf21884": {
    "id": "rf21884",
@@ -12038,7 +12038,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf21967": {
    "id": "rf21967",
@@ -12062,7 +12062,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 6400000
   },
   "rf21973": {
@@ -12087,7 +12087,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1450000
   },
   "rf14025": {
@@ -12110,7 +12110,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf22825": {
    "id": "rf22825",
@@ -12156,7 +12156,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "rf8148": {
    "id": "rf8148",
@@ -12180,7 +12180,7 @@
    "origem": "raulfulgencio",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3898-GLI": {
    "id": "giAP3898-GLI",
@@ -12202,7 +12202,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3353-GLI": {
    "id": "giAP3353-GLI",
@@ -12224,7 +12224,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3733-GLI": {
    "id": "giAP3733-GLI",
@@ -12246,7 +12246,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3296-GLI": {
    "id": "giAP3296-GLI",
@@ -12268,7 +12268,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 3367000
   },
   "giAP2829-GLI": {
@@ -12291,7 +12291,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 2221000,
    "area_anunciada": 198
   },
@@ -12315,7 +12315,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP2755-GLI": {
    "id": "giAP2755-GLI",
@@ -12337,7 +12337,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3476-GLI": {
    "id": "giAP3476-GLI",
@@ -12359,7 +12359,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3141-GLI": {
    "id": "giAP3141-GLI",
@@ -12381,7 +12381,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1735000,
    "area_anunciada": 151
   },
@@ -12405,7 +12405,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "giAP3605-GLI": {
@@ -12428,7 +12428,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1448000
   },
   "giAP3042-GLI": {
@@ -12451,7 +12451,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1399000
   },
   "giAP3494-GLI": {
@@ -12474,7 +12474,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "giAP3481-GLI": {
    "id": "giAP3481-GLI",
@@ -12496,7 +12496,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1233000
   },
   "sa55621": {
@@ -12631,7 +12631,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz7860": {
    "id": "pz7860",
@@ -12679,7 +12679,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz12176": {
    "id": "pz12176",
@@ -12703,7 +12703,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz12627": {
    "id": "pz12627",
@@ -12727,7 +12727,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz12602": {
    "id": "pz12602",
@@ -12751,7 +12751,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz12004": {
    "id": "pz12004",
@@ -12775,7 +12775,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz11099": {
    "id": "pz11099",
@@ -12799,7 +12799,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10993": {
    "id": "pz10993",
@@ -12823,7 +12823,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "pz10991": {
@@ -12848,7 +12848,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10987": {
    "id": "pz10987",
@@ -12872,7 +12872,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10948": {
    "id": "pz10948",
@@ -12896,7 +12896,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10938": {
    "id": "pz10938",
@@ -12920,7 +12920,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10933": {
    "id": "pz10933",
@@ -12944,7 +12944,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10931": {
    "id": "pz10931",
@@ -12968,7 +12968,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz10929": {
    "id": "pz10929",
@@ -12992,7 +12992,7 @@
    "origem": "perez",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "ct212350": {
    "id": "ct212350",
@@ -13191,7 +13191,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP5730-INIC": {
    "id": "inAP5730-INIC",
@@ -13213,7 +13213,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP5995-INIC": {
    "id": "inAP5995-INIC",
@@ -13235,7 +13235,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP2702-INIC": {
    "id": "inAP2702-INIC",
@@ -13257,7 +13257,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP3851-INIC": {
    "id": "inAP3851-INIC",
@@ -13279,7 +13279,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP5983-INIC": {
    "id": "inAP5983-INIC",
@@ -13323,7 +13323,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "cm48544606": {
    "id": "cm48544606",
@@ -13372,7 +13372,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13506-AURO": {
    "id": "auAP13506-AURO",
@@ -13396,7 +13396,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13124-AURO": {
    "id": "auAP13124-AURO",
@@ -13420,7 +13420,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13923-AURO": {
    "id": "auAP13923-AURO",
@@ -13444,7 +13444,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP12603-AURO": {
    "id": "auAP12603-AURO",
@@ -13490,7 +13490,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13442-AURO": {
    "id": "auAP13442-AURO",
@@ -13514,7 +13514,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP12612-AURO": {
    "id": "auAP12612-AURO",
@@ -13536,7 +13536,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 3367000,
    "condominio": "Lotus",
    "contexto": true,
@@ -13564,7 +13564,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 2221000,
    "area_anunciada": 198
   },
@@ -13588,7 +13588,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "ORO",
    "contexto": true,
    "det": true
@@ -13613,7 +13613,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "ORO",
    "contexto": true,
    "det": true
@@ -13638,7 +13638,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "ORO",
    "contexto": true,
    "det": true
@@ -13663,7 +13663,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Zahra",
    "contexto": true,
    "det": true,
@@ -13689,7 +13689,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Terrazza di Rimini",
    "contexto": true,
    "det": true
@@ -13714,7 +13714,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Hera",
    "contexto": true,
    "det": true
@@ -13739,7 +13739,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Wynn",
    "contexto": true,
    "det": true
@@ -13764,7 +13764,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Wynn",
    "contexto": true,
    "det": true
@@ -13789,7 +13789,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Hera",
    "contexto": true,
    "det": true
@@ -13814,7 +13814,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Lina",
    "contexto": true,
    "det": true
@@ -13861,7 +13861,7 @@
    "origem": "monaco",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Oscar",
    "contexto": true,
    "det": true
@@ -13886,7 +13886,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "cbCI79": {
    "id": "cbCI79",
@@ -13908,7 +13908,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1450000
   },
   "cbCI80": {
@@ -13931,7 +13931,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 2800000
   },
   "cbCI31": {
@@ -13956,7 +13956,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "cbCI11": {
    "id": "cbCI11",
@@ -13980,7 +13980,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "cbCI207": {
    "id": "cbCI207",
@@ -14004,7 +14004,7 @@
    "origem": "cube",
    "visivel": true,
    "detectado": "2026-11-06T15:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1550837889": {
    "id": "o1550837889",
@@ -14050,7 +14050,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T17:53:53Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "Oase",
    "contexto": true,
    "det": true
@@ -14075,7 +14075,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-06T17:53:53Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 938893,
    "condominio": "Oase",
    "contexto": true,
@@ -15167,7 +15167,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-12T23:11:21Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": "ORO",
    "contexto": true,
    "det": true
@@ -16921,7 +16921,7 @@
    "origem": "gleba",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "sa56210": {
    "id": "sa56210",
@@ -16991,7 +16991,7 @@
    "origem": "perez",
    "visivel": false,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "pz12799": {
    "id": "pz12799",
@@ -17014,7 +17014,7 @@
    "origem": "perez",
    "visivel": false,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP6151-INIC": {
    "id": "inAP6151-INIC",
@@ -17037,7 +17037,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4822-INIC": {
    "id": "inAP4822-INIC",
@@ -17060,7 +17060,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4298-INIC": {
    "id": "inAP4298-INIC",
@@ -17083,7 +17083,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4819-INIC": {
    "id": "inAP4819-INIC",
@@ -17106,7 +17106,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP3226-INIC": {
    "id": "inAP3226-INIC",
@@ -17129,7 +17129,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP5839-INIC": {
    "id": "inAP5839-INIC",
@@ -17152,7 +17152,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4297-INIC": {
    "id": "inAP4297-INIC",
@@ -17175,7 +17175,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4818-INIC": {
    "id": "inAP4818-INIC",
@@ -17198,7 +17198,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4821-INIC": {
    "id": "inAP4821-INIC",
@@ -17221,7 +17221,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP5634-INIC": {
    "id": "inAP5634-INIC",
@@ -17244,7 +17244,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4823-INIC": {
    "id": "inAP4823-INIC",
@@ -17267,7 +17267,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "inAP5092-INIC": {
@@ -17291,7 +17291,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 55
   },
   "cm48863992": {
@@ -17500,7 +17500,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "csAP0902-CBEX": {
    "id": "csAP0902-CBEX",
@@ -17524,7 +17524,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "csAP1820-CBEX": {
    "id": "csAP1820-CBEX",
@@ -17548,7 +17548,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "csAP1651-CBEX": {
    "id": "csAP1651-CBEX",
@@ -17573,7 +17573,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "csAP1912-CBEX": {
    "id": "csAP1912-CBEX",
@@ -17598,7 +17598,7 @@
    "origem": "casttelo",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0877-HUMO": {
    "id": "huAP0877-HUMO",
@@ -17623,7 +17623,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0910-HUMO": {
    "id": "huAP0910-HUMO",
@@ -17648,7 +17648,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0997-HUMO": {
    "id": "huAP0997-HUMO",
@@ -17673,7 +17673,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0518-HUMO": {
    "id": "huAP0518-HUMO",
@@ -17698,7 +17698,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0634-HUMO": {
    "id": "huAP0634-HUMO",
@@ -17723,7 +17723,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0465-HUMO": {
    "id": "huAP0465-HUMO",
@@ -17748,7 +17748,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0896-HUMO": {
    "id": "huAP0896-HUMO",
@@ -17772,7 +17772,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0963-HUMO": {
    "id": "huAP0963-HUMO",
@@ -17797,7 +17797,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0979-HUMO": {
    "id": "huAP0979-HUMO",
@@ -17822,7 +17822,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "huAP0841-HUMO": {
    "id": "huAP0841-HUMO",
@@ -17846,7 +17846,7 @@
    "origem": "humaita",
    "visivel": true,
    "detectado": "2026-11-16T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0497_EPSEG": {
    "id": "arAP0497_EPSEG",
@@ -17896,7 +17896,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-15T14:45:29Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0280_VERT": {
    "id": "arAP0280_VERT",
@@ -17921,7 +17921,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-26T15:33:21Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2478_ZBM": {
    "id": "arAP2478_ZBM",
@@ -17948,7 +17948,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-10T16:55:56Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0132_LUKI": {
    "id": "arAP0132_LUKI",
@@ -17973,7 +17973,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-03T14:34:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2585_ZBM": {
    "id": "arAP2585_ZBM",
@@ -17998,7 +17998,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-16T14:24:13Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2444_CRV": {
    "id": "arAP2444_CRV",
@@ -18024,7 +18024,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T14:58:53Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5374_HMN": {
    "id": "arAP5374_HMN",
@@ -18050,7 +18050,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-10-21T13:56:08Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0211_GOLDPR": {
    "id": "arAP0211_GOLDPR",
@@ -18076,7 +18076,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-27T12:15:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5986_HMN": {
    "id": "arAP5986_HMN",
@@ -18102,7 +18102,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-16T15:20:05Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0152_FA": {
    "id": "arAP0152_FA",
@@ -18127,7 +18127,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-28T19:18:02Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0035_ANPRIM": {
    "id": "arAP0035_ANPRIM",
@@ -18152,7 +18152,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-28T20:54:08Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4497_GPRDO": {
    "id": "arAP4497_GPRDO",
@@ -18178,7 +18178,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-04T19:30:04Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5106_HMN": {
    "id": "arAP5106_HMN",
@@ -18204,7 +18204,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-14T14:40:50Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP6398_HMN": {
    "id": "arAP6398_HMN",
@@ -18230,7 +18230,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-28T18:29:11Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1250000
   },
   "arAP4635_GEUMIN": {
@@ -18257,7 +18257,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-02T13:37:07Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1746_MITRAL": {
    "id": "arAP1746_MITRAL",
@@ -18280,7 +18280,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-17T20:37:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4234_GPRDO": {
    "id": "arAP4234_GPRDO",
@@ -18306,7 +18306,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-05-15T18:07:24Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1710_MITRAL": {
    "id": "arAP1710_MITRAL",
@@ -18329,7 +18329,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-16T16:03:53Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4498_HMN": {
    "id": "arAP4498_HMN",
@@ -18355,7 +18355,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-12-19T19:44:51Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2448_CRV": {
    "id": "arAP2448_CRV",
@@ -18381,7 +18381,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T14:58:57Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP6286_HMN": {
    "id": "arAP6286_HMN",
@@ -18407,7 +18407,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-24T14:28:53Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1300000
   },
   "arAP0141_VERT": {
@@ -18434,7 +18434,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-30T16:59:13Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5856_HMN": {
    "id": "arAP5856_HMN",
@@ -18460,7 +18460,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-04T17:29:40Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4474_GPRDO": {
    "id": "arAP4474_GPRDO",
@@ -18486,7 +18486,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-27T21:21:43Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4057_GEUMIN": {
    "id": "arAP4057_GEUMIN",
@@ -18536,7 +18536,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-10T14:50:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5424_HMN": {
    "id": "arAP5424_HMN",
@@ -18562,7 +18562,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-06T18:25:58Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1706_MITRAL": {
    "id": "arAP1706_MITRAL",
@@ -18585,7 +18585,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-15T19:41:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0029_DRM": {
    "id": "arAP0029_DRM",
@@ -18610,7 +18610,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-11-13T13:02:00Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5475_HMN": {
    "id": "arAP5475_HMN",
@@ -18636,7 +18636,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-25T18:50:25Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5258_LDNCRE": {
    "id": "arAP5258_LDNCRE",
@@ -18662,7 +18662,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-26T19:37:40Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5104_HMN": {
    "id": "arAP5104_HMN",
@@ -18688,7 +18688,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-09T18:12:29Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0151_LUKI": {
    "id": "arAP0151_LUKI",
@@ -18713,7 +18713,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-08T13:28:11Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5262_LDNCRE": {
    "id": "arAP5262_LDNCRE",
@@ -18739,7 +18739,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T13:32:33Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4385_GPRDO": {
    "id": "arAP4385_GPRDO",
@@ -18764,7 +18764,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-12T19:00:23Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "arAP0144_DRM": {
@@ -18790,7 +18790,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-01-15T13:22:51Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "arAP5257_LDNCRE": {
@@ -18817,7 +18817,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-26T18:59:22Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0095_VERT": {
    "id": "arAP0095_VERT",
@@ -18841,7 +18841,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-10-23T20:01:45Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4314_GEUMIN": {
    "id": "arAP4314_GEUMIN",
@@ -18866,7 +18866,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-04T18:10:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2196_CRV": {
    "id": "arAP2196_CRV",
@@ -18892,7 +18892,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-19T14:45:24Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5116_HMN": {
    "id": "arAP5116_HMN",
@@ -18918,7 +18918,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-16T19:28:42Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5101_HMN": {
    "id": "arAP5101_HMN",
@@ -18944,7 +18944,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-09T15:05:35Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0027_DRM": {
    "id": "arAP0027_DRM",
@@ -18994,7 +18994,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-12-18T18:28:23Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4200_GEUMIN": {
    "id": "arAP4200_GEUMIN",
@@ -19019,7 +19019,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-19T17:18:30Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2494_ZBM": {
    "id": "arAP2494_ZBM",
@@ -19045,7 +19045,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-01T18:46:07Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0693_IMTA": {
    "id": "arAP0693_IMTA",
@@ -19071,7 +19071,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-16T18:06:00Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP6033_HMN": {
    "id": "arAP6033_HMN",
@@ -19097,7 +19097,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-07-01T13:55:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4780_HMN": {
    "id": "arAP4780_HMN",
@@ -19123,7 +19123,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-03-06T15:30:09Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 1900000
   },
   "arAP0350_HMN": {
@@ -19150,7 +19150,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:25:06Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0351_HMN": {
    "id": "arAP0351_HMN",
@@ -19176,7 +19176,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:25:08Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5261_LDNCRE": {
    "id": "arAP5261_LDNCRE",
@@ -19202,7 +19202,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T13:06:12Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 154
   },
   "arAP0349_HMN": {
@@ -19229,7 +19229,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:25:04Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4473_GPRDO": {
    "id": "arAP4473_GPRDO",
@@ -19255,7 +19255,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-27T20:14:29Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP0354_HMN": {
@@ -19282,7 +19282,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:25:14Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0130_MBNI": {
    "id": "arAP0130_MBNI",
@@ -19307,7 +19307,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-06T18:29:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5265_LDNCRE": {
    "id": "arAP5265_LDNCRE",
@@ -19333,7 +19333,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T17:59:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4649_CRV": {
    "id": "arAP4649_CRV",
@@ -19359,7 +19359,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-09-21T16:14:58Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP0026_DRM": {
@@ -19385,7 +19385,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-11-12T19:51:52Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP6161_HMN": {
@@ -19412,7 +19412,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-17T14:27:14Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5100_HMN": {
    "id": "arAP5100_HMN",
@@ -19438,7 +19438,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-09T15:00:40Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP5266_LDNCRE": {
@@ -19465,7 +19465,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T18:50:11Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP4157_GEUMIN": {
@@ -19492,7 +19492,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-10-28T12:22:04Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP0309_HMN": {
@@ -19519,7 +19519,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:23:50Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP0303_HMN": {
@@ -19546,7 +19546,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-01T19:23:38Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "arAP0127_VERT": {
@@ -19570,7 +19570,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-12T17:04:53Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1232_MITRAL": {
    "id": "arAP1232_MITRAL",
@@ -19596,7 +19596,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-21T17:15:43Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0096_CARL": {
    "id": "arAP0096_CARL",
@@ -19647,7 +19647,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-02-07T17:11:05Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4416_HMN": {
    "id": "arAP4416_HMN",
@@ -19673,7 +19673,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-11-21T19:52:46Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0194_DRM": {
    "id": "arAP0194_DRM",
@@ -19698,7 +19698,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-12T19:47:25Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5115_HMN": {
    "id": "arAP5115_HMN",
@@ -19724,7 +19724,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-16T19:17:58Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4594_CRV": {
    "id": "arAP4594_CRV",
@@ -19750,7 +19750,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-07-30T18:51:09Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0669_NANDES": {
    "id": "arAP0669_NANDES",
@@ -19775,7 +19775,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-02T12:16:26Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP3913_GEUMIN": {
    "id": "arAP3913_GEUMIN",
@@ -19801,7 +19801,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-05-27T19:58:03Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5339_LDNCRE": {
    "id": "arAP5339_LDNCRE",
@@ -19826,7 +19826,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-14T12:52:23Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4615_CRV": {
    "id": "arAP4615_CRV",
@@ -19852,7 +19852,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-17T12:15:22Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0131_LUKI": {
    "id": "arAP0131_LUKI",
@@ -19877,7 +19877,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-03T14:13:01Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4323_GEUMIN": {
    "id": "arAP4323_GEUMIN",
@@ -19903,7 +19903,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-10T17:44:42Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5925_HMN": {
    "id": "arAP5925_HMN",
@@ -19929,7 +19929,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-05-25T20:11:32Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2286_ZBM": {
    "id": "arAP2286_ZBM",
@@ -19955,7 +19955,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-05-26T19:06:27Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0103_CARL": {
    "id": "arAP0103_CARL",
@@ -20004,7 +20004,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-15T12:49:14Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0102_CARL": {
    "id": "arAP0102_CARL",
@@ -20056,7 +20056,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-10-29T14:04:55Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0216_VERT": {
    "id": "arAP0216_VERT",
@@ -20080,7 +20080,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-06-17T13:11:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4088_GEUMIN": {
    "id": "arAP4088_GEUMIN",
@@ -20106,7 +20106,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-09-17T02:26:41Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0090_CARL": {
    "id": "arAP0090_CARL",
@@ -20158,7 +20158,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T12:37:18Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5144_LDNCRE": {
    "id": "arAP5144_LDNCRE",
@@ -20183,7 +20183,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-07-11T16:47:54Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0396_EPSEG": {
    "id": "arAP0396_EPSEG",
@@ -20209,7 +20209,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-11-24T22:04:12Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5263_LDNCRE": {
    "id": "arAP5263_LDNCRE",
@@ -20235,7 +20235,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T14:26:20Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0133_DRM": {
    "id": "arAP0133_DRM",
@@ -20260,7 +20260,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-11-21T03:46:15Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0175_DRM": {
    "id": "arAP0175_DRM",
@@ -20285,7 +20285,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-09-26T21:54:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4291_GEUMIN": {
    "id": "arAP4291_GEUMIN",
@@ -20310,7 +20310,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-17T22:47:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0071_DRM": {
    "id": "arAP0071_DRM",
@@ -20335,7 +20335,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-03-04T18:37:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4899_HMN": {
    "id": "arAP4899_HMN",
@@ -20360,7 +20360,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-04-02T13:12:57Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0215_GOLDPR": {
    "id": "arAP0215_GOLDPR",
@@ -20385,7 +20385,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-30T13:47:24Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4371_GEUMIN": {
    "id": "arAP4371_GEUMIN",
@@ -20411,7 +20411,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-10T17:53:16Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0101_CARL": {
    "id": "arAP0101_CARL",
@@ -20462,7 +20462,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-08-27T19:45:01Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0218_GOLDPR": {
    "id": "arAP0218_GOLDPR",
@@ -20488,7 +20488,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-04-01T20:12:14Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0058_LUKI": {
    "id": "arAP0058_LUKI",
@@ -20513,7 +20513,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-08-29T15:09:02Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0021_DRM": {
    "id": "arAP0021_DRM",
@@ -20538,7 +20538,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-11-07T15:13:23Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0059_CARL": {
    "id": "arAP0059_CARL",
@@ -20589,7 +20589,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-03T13:31:50Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0104_CARL": {
    "id": "arAP0104_CARL",
@@ -20692,7 +20692,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-03-27T13:11:23Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0099_CARL": {
    "id": "arAP0099_CARL",
@@ -20743,7 +20743,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2023-08-29T15:08:56Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0098_CARL": {
    "id": "arAP0098_CARL",
@@ -20794,7 +20794,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-11-03T18:47:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP3950_GEUMIN": {
    "id": "arAP3950_GEUMIN",
@@ -20819,7 +20819,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-06-30T15:50:03Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0173_DRM": {
    "id": "arAP0173_DRM",
@@ -20844,7 +20844,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-09-16T15:27:16Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0113_CARL": {
    "id": "arAP0113_CARL",
@@ -20921,7 +20921,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-27T14:34:57Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4179_HMN": {
    "id": "arAP4179_HMN",
@@ -20947,7 +20947,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2024-08-15T14:08:01Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP3276_GEUMIN": {
    "id": "arAP3276_GEUMIN",
@@ -20972,7 +20972,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-02-25T23:46:05Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1121_MITRAL": {
    "id": "arAP1121_MITRAL",
@@ -20998,7 +20998,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-04-03T16:32:59Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0052_VERT": {
    "id": "arAP0052_VERT",
@@ -21024,7 +21024,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-08-04T19:54:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1161_MITRAL": {
    "id": "arAP1161_MITRAL",
@@ -21049,7 +21049,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-05-27T16:44:11Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP1702_MITRAL": {
    "id": "arAP1702_MITRAL",
@@ -21075,7 +21075,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-10-09T17:32:57Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0221_DRM": {
    "id": "arAP0221_DRM",
@@ -21100,7 +21100,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-07-29T14:32:38Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4309_GEUMIN": {
    "id": "arAP4309_GEUMIN",
@@ -21125,7 +21125,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-02-28T17:12:00Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5322_HMN": {
    "id": "arAP5322_HMN",
@@ -21151,7 +21151,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2025-10-06T14:17:10Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4525_GPRDO": {
    "id": "arAP4525_GPRDO",
@@ -21177,7 +21177,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-07-27T19:27:37Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP5264_LDNCRE": {
    "id": "arAP5264_LDNCRE",
@@ -21203,7 +21203,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-27T17:05:24Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP4262_GEUMIN": {
    "id": "arAP4262_GEUMIN",
@@ -21229,7 +21229,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-01-21T15:01:21Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP0040_CARL": {
    "id": "arAP0040_CARL",
@@ -21281,7 +21281,7 @@
    "origem": "88imoveis",
    "visivel": true,
    "detectado": "2026-10-26T18:22:11Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "arAP2093_OOIMOB": {
    "id": "arAP2093_OOIMOB",
@@ -21304,7 +21304,7 @@
    "origem": "88imoveis",
    "visivel": true,
    "detectado": "2026-10-26T19:29:41Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "lfcmllw6hx": {
    "id": "lfcmllw6hx",
@@ -23745,7 +23745,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-17T22:57:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13349-AURO": {
    "id": "auAP13349-AURO",
@@ -23772,7 +23772,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-17T22:57:44Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 4790000
   },
   "auAP9256-AURO": {
@@ -23800,7 +23800,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-17T22:57:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP14029-AURO": {
    "id": "auAP14029-AURO",
@@ -23825,7 +23825,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-17T22:57:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "auAP13270-AURO": {
    "id": "auAP13270-AURO",
@@ -23850,7 +23850,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-11-17T22:57:44Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x52305": {
    "id": "x52305",
@@ -23874,7 +23874,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x51577": {
    "id": "x51577",
@@ -23897,7 +23897,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x51582": {
    "id": "x51582",
@@ -23920,7 +23920,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x51637": {
    "id": "x51637",
@@ -23944,7 +23944,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x5700": {
    "id": "x5700",
@@ -23968,7 +23968,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x52133": {
    "id": "x52133",
@@ -23992,7 +23992,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x52132": {
    "id": "x52132",
@@ -24016,7 +24016,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "x52019": {
    "id": "x52019",
@@ -24040,7 +24040,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "preco_anterior": 6100000
   },
   "x51956": {
@@ -24064,7 +24064,7 @@
    "origem": "x5",
    "visivel": true,
    "detectado": "2026-11-17T00:48:31Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "g2923225161": {
@@ -26100,7 +26100,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-19T23:00:24Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2923615382": {
    "id": "g2923615382",
@@ -27702,7 +27702,7 @@
    "contexto": true,
    "visivel": false,
    "detectado": "2026-11-23T17:15:22Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2820290448": {
    "id": "g2820290448",
@@ -27727,7 +27727,7 @@
    "contexto": true,
    "visivel": false,
    "detectado": "2026-11-23T17:15:22Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1555254035": {
    "id": "o1555254035",
@@ -28049,7 +28049,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-11-24T12:00:25Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "cm49152200": {
    "id": "cm49152200",
@@ -28173,7 +28173,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-11-25T12:00:32Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1555793111": {
    "id": "o1555793111",
@@ -28595,7 +28595,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-01T12:00:30Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925133106": {
    "id": "g2925133106",
@@ -28764,7 +28764,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-01T23:14:13Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1557494215": {
    "id": "o1557494215",
@@ -28891,7 +28891,7 @@
    "condominio": "Wave",
    "visivel": true,
    "detectado": "2026-12-02T12:00:28Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925214546": {
    "id": "g2925214546",
@@ -29063,7 +29063,7 @@
    "origem": "raulfulgencio",
    "visivel": false,
    "detectado": "2026-12-02T23:07:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925589960": {
    "id": "g2925589960",
@@ -29087,7 +29087,7 @@
    "condominio": "La Torre",
    "visivel": true,
    "detectado": "2026-12-03T12:00:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925586493": {
    "id": "g2925586493",
@@ -29287,7 +29287,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4492-INIC": {
    "id": "inAP4492-INIC",
@@ -29311,7 +29311,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4497-INIC": {
    "id": "inAP4497-INIC",
@@ -29335,7 +29335,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "inAP4493-INIC": {
@@ -29360,7 +29360,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4491-INIC": {
    "id": "inAP4491-INIC",
@@ -29384,7 +29384,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4494-INIC": {
    "id": "inAP4494-INIC",
@@ -29408,7 +29408,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4495-INIC": {
    "id": "inAP4495-INIC",
@@ -29432,7 +29432,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4499-INIC": {
    "id": "inAP4499-INIC",
@@ -29456,7 +29456,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "inAP4496-INIC": {
    "id": "inAP4496-INIC",
@@ -29480,7 +29480,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "area_anunciada": 198
   },
   "cm49479733": {
@@ -29532,7 +29532,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-12-03T17:26:48Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925674126": {
    "id": "g2925674126",
@@ -29559,7 +29559,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-03T23:36:30Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925672662": {
    "id": "g2925672662",
@@ -29758,7 +29758,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-04T23:33:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925846842": {
    "id": "g2925846842",
@@ -29785,7 +29785,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-04T23:33:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925846841": {
    "id": "g2925846841",
@@ -29812,7 +29812,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-04T23:33:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925844391": {
    "id": "g2925844391",
@@ -29839,7 +29839,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-04T23:33:31Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1558588201": {
    "id": "o1558588201",
@@ -30066,7 +30066,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-05T12:02:02Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2876485882": {
    "id": "g2876485882",
@@ -30165,7 +30165,7 @@
    "origem": "aurora",
    "visivel": true,
    "detectado": "2026-12-07T23:13:36Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2926317000": {
    "id": "g2926317000",
@@ -30189,7 +30189,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-08T12:09:39Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2926315223": {
    "id": "g2926315223",
@@ -30215,7 +30215,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-08T12:09:39Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2925659635": {
    "id": "g2925659635",
@@ -30531,7 +30531,7 @@
    "condominio": "Lakeside Residence",
    "visivel": true,
    "detectado": "2026-12-09T12:00:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1559568810": {
    "id": "o1559568810",
@@ -30650,7 +30650,7 @@
    "origem": "arbo",
    "visivel": true,
    "detectado": "2026-12-09T23:54:41Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2926623163": {
    "id": "g2926623163",
@@ -30676,7 +30676,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-10T12:00:56Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1559914535": {
    "id": "o1559914535",
@@ -31050,7 +31050,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-11T12:00:26Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1560124991": {
    "id": "o1560124991",
@@ -31097,7 +31097,7 @@
    "origem": "inglaterra",
    "visivel": true,
    "detectado": "2026-12-11T17:14:03Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2926877545": {
    "id": "g2926877545",
@@ -31175,7 +31175,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-12T12:15:35Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1560420235": {
    "id": "o1560420235",
@@ -31561,7 +31561,7 @@
    "origem": "arbo",
    "visivel": false,
    "detectado": "2026-12-14T23:10:00Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2927426116": {
    "id": "g2927426116",
@@ -31588,7 +31588,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-15T12:00:25Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1509296258": {
    "id": "o1509296258",
@@ -31633,7 +31633,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-15T17:09:17Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1561112393": {
    "id": "o1561112393",
@@ -31706,7 +31706,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-15T23:16:00Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2927478731": {
    "id": "g2927478731",
@@ -32055,7 +32055,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-16T12:00:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1561436755": {
    "id": "o1561436755",
@@ -32591,7 +32591,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-17T12:03:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2927733730": {
    "id": "g2927733730",
@@ -33605,7 +33605,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-23T12:00:37Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2928670523": {
    "id": "g2928670523",
@@ -33630,7 +33630,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-23T17:00:34Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1563302957": {
    "id": "o1563302957",
@@ -33679,7 +33679,7 @@
    "origem": "chavesnamao",
    "visivel": true,
    "detectado": "2026-12-24T12:07:45Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "o1511143259": {
    "id": "o1511143259",
@@ -33771,7 +33771,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-24T23:01:09Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2928843714": {
    "id": "g2928843714",
@@ -33794,7 +33794,7 @@
    "publicado": "2026-12-24T20:59:16Z",
    "visivel": true,
    "detectado": "2026-12-24T23:01:09Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "g2928843284": {
@@ -33819,7 +33819,7 @@
    "condominio": "",
    "visivel": true,
    "detectado": "2026-12-24T23:01:09Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2928841078": {
    "id": "g2928841078",
@@ -33842,7 +33842,7 @@
    "publicado": "2026-12-24T20:59:16Z",
    "visivel": true,
    "detectado": "2026-12-24T23:01:09Z",
-   "visto": "2026-12-27T17:00:33Z",
+   "visto": "2026-12-27T23:52:27Z",
    "condominio": ""
   },
   "o1563641466": {
@@ -34057,7 +34057,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-27T17:00:33Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   },
   "g2929154776": {
    "id": "g2929154776",
@@ -34084,7 +34084,7 @@
    "contexto": true,
    "visivel": true,
    "detectado": "2026-12-27T17:00:33Z",
-   "visto": "2026-12-27T17:00:33Z"
+   "visto": "2026-12-27T23:52:27Z"
   }
  },
  "imoveis": [
@@ -36209,7 +36209,7 @@
     }
    ],
    "media": {
-    "ref_m2": 12206,
+    "ref_m2": 12227,
     "base": "Wynn",
     "n": 8,
     "pct": 2
@@ -36408,10 +36408,10 @@
     }
    ],
    "media": {
-    "ref_m2": 12311,
+    "ref_m2": 12332,
     "base": "Wynn",
     "n": 8,
-    "pct": 0
+    "pct": -1
    }
   },
   {
@@ -37293,7 +37293,7 @@
    "media": {
     "ref_m2": 13333,
     "base": "Palazzo Veronesi",
-    "n": 5,
+    "n": 4,
     "pct": 7
    }
   },
@@ -38366,7 +38366,7 @@
      "preco": 6300000,
      "area": 427,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "vivareal",
@@ -38374,7 +38374,7 @@
      "preco": 6300000,
      "area": 427,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "olx",
@@ -38382,7 +38382,7 @@
      "preco": 6300000,
      "area": 427,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "zap",
@@ -38594,7 +38594,7 @@
    "media": {
     "ref_m2": 13333,
     "base": "Palazzo Veronesi",
-    "n": 5,
+    "n": 4,
     "pct": 10
    }
   },
@@ -40642,7 +40642,7 @@
      "preco": 3450000,
      "area": 283,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "vivareal",
@@ -40650,7 +40650,7 @@
      "preco": 3450000,
      "area": 283,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "olx",
@@ -40658,7 +40658,7 @@
      "preco": 3450000,
      "area": 283,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "zap",
@@ -41892,10 +41892,10 @@
     }
    ],
    "media": {
-    "ref_m2": 13333,
+    "ref_m2": 13780,
     "base": "Palazzo Veronesi",
-    "n": 5,
-    "pct": -7
+    "n": 4,
+    "pct": -10
    }
   },
   {
@@ -41972,7 +41972,7 @@
     "ref_m2": 11932,
     "base": "Torre Verona",
     "n": 13,
-    "pct": 17
+    "pct": 14
    }
   },
   {
@@ -42863,10 +42863,10 @@
     }
    ],
    "media": {
-    "ref_m2": 12206,
+    "ref_m2": 12227,
     "base": "Wynn",
     "n": 8,
-    "pct": 3
+    "pct": 2
    }
   },
   {
@@ -44139,10 +44139,10 @@
     }
    ],
    "media": {
-    "ref_m2": 13333,
+    "ref_m2": 13780,
     "base": "Palazzo Veronesi",
-    "n": 5,
-    "pct": 0
+    "n": 4,
+    "pct": -3
    }
   },
   {
@@ -44289,7 +44289,7 @@
      "preco": 1485000,
      "area": 119,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "vivareal",
@@ -44297,7 +44297,7 @@
      "preco": 1485000,
      "area": 119,
      "area_anunciada": null,
-     "novo": true
+     "novo": null
     },
     {
      "portal": "zap",
@@ -44317,7 +44317,7 @@
     }
    ],
    "media": {
-    "ref_m2": 12206,
+    "ref_m2": 12227,
     "base": "Wynn",
     "n": 8,
     "pct": 2
@@ -44578,10 +44578,10 @@
     }
    ],
    "media": {
-    "ref_m2": 13333,
+    "ref_m2": 13780,
     "base": "Palazzo Veronesi",
-    "n": 5,
-    "pct": 0
+    "n": 4,
+    "pct": -3
    }
   },
   {
@@ -46911,7 +46911,7 @@
     }
    ],
    "media": {
-    "ref_m2": 12206,
+    "ref_m2": 12227,
     "base": "Wynn",
     "n": 8,
     "pct": 7
@@ -47376,7 +47376,7 @@
     "ref_m2": 11932,
     "base": "Torre Verona",
     "n": 13,
-    "pct": 17
+    "pct": 18
    }
   },
   {
@@ -48910,25 +48910,25 @@
    "abaixo": true
   }
  ],
- "atualizado": "2026-12-27T17:00:33Z",
+ "atualizado": "2026-12-27T23:52:27Z",
  "completo_em": {
-  "raulfulgencio": "2026-12-27T17:00:33Z",
-  "gleba": "2026-12-27T17:00:33Z",
+  "raulfulgencio": "2026-12-27T23:52:27Z",
+  "gleba": "2026-12-27T23:52:27Z",
   "santamerica": "2026-11-19T12:00:39Z",
-  "perez": "2026-12-27T17:00:33Z",
-  "catuai": "2026-12-27T17:00:33Z",
-  "inglaterra": "2026-12-27T17:00:33Z",
-  "casttelo": "2026-12-27T17:00:33Z",
-  "cube": "2026-12-27T17:00:33Z",
-  "humaita": "2026-12-27T17:00:33Z",
-  "cruciol": "2026-12-27T17:00:33Z",
-  "arbo": "2026-12-27T17:00:33Z",
-  "88imoveis": "2026-12-27T17:00:33Z",
+  "perez": "2026-12-27T23:52:27Z",
+  "catuai": "2026-12-27T23:52:27Z",
+  "inglaterra": "2026-12-27T23:52:27Z",
+  "casttelo": "2026-12-27T23:52:27Z",
+  "cube": "2026-12-27T23:52:27Z",
+  "humaita": "2026-12-27T23:52:27Z",
+  "cruciol": "2026-12-27T23:52:27Z",
+  "arbo": "2026-12-27T23:52:27Z",
+  "88imoveis": "2026-12-27T23:52:27Z",
   "loft": "2026-12-08T12:09:39Z",
-  "galmo": "2026-12-27T17:00:33Z",
-  "aurora": "2026-12-27T17:00:33Z",
-  "monaco": "2026-12-27T17:00:33Z",
-  "x5": "2026-12-27T17:00:33Z"
+  "galmo": "2026-12-27T23:52:27Z",
+  "aurora": "2026-12-27T23:52:27Z",
+  "monaco": "2026-12-27T23:52:27Z",
+  "x5": "2026-12-27T23:52:27Z"
  },
  "areas_predio": {
   "gaia": {
